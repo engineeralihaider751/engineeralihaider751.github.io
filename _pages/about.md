@@ -24,6 +24,16 @@ redirect_from:
   </div>
 </div>
 
+<div style="background:#fafaf8; border:1px solid #e6dede; border-left:4px solid #8B0000; border-radius:6px; padding:16px 22px; margin:20px 0 24px;">
+  <div style="font-weight:600; color:#222; margin-bottom:10px;">Academic &amp; Research Profiles</div>
+  <div style="display:flex; gap:10px; flex-wrap:wrap;">
+    <a href="https://scholar.google.com/citations?user=tRtulSAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#8B0000; border:1px solid #d9b0b0; padding:7px 14px; border-radius:4px; font-weight:600; font-size:0.88em; text-decoration:none;"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+    <a href="https://www.researchgate.net/profile/Muhammad-Ali-Haider-4" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#8B0000; border:1px solid #d9b0b0; padding:7px 14px; border-radius:4px; font-weight:600; font-size:0.88em; text-decoration:none;"><i class="fab fa-researchgate" aria-hidden="true"></i> ResearchGate</a>
+    <a href="https://orcid.org/0009-0003-9416-9690" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#8B0000; border:1px solid #d9b0b0; padding:7px 14px; border-radius:4px; font-weight:600; font-size:0.88em; text-decoration:none;"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
+    <a href="https://www.webofscience.com/wos/author/record/LDE-9086-2024" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:#fff; color:#8B0000; border:1px solid #d9b0b0; padding:7px 14px; border-radius:4px; font-weight:600; font-size:0.88em; text-decoration:none;"><i class="fas fa-globe" aria-hidden="true"></i> Web of Science</a>
+  </div>
+</div>
+
 <div style="background:#fafaf8; border-top:2px solid #8B0000; border-radius:4px; padding:24px 28px; margin-top:28px; display:flex; gap:48px; flex-wrap:wrap;">
 
   <div style="flex:1; min-width:220px;">
