@@ -9,6 +9,10 @@ redirect_from:
 
 {% include base_path %}
 
+<div style="margin-bottom:24px;">
+  <a href="https://drive.google.com/file/d/1Sf6pBBplPJs2_mUQ7wAB96tmahSE4BYY/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:#8B0000; color:#fff; padding:10px 22px; border-radius:5px; font-weight:600; font-size:0.95em; text-decoration:none;"><i class="fas fa-download"></i> Download CV (PDF)</a>
+</div>
+
 ## Muhammad Ali Haider
 
 * **Nationality:** Pakistani
