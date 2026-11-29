@@ -1,5 +1,7 @@
 # Muhammad Ali Haider — Personal Academic & Engineering Website
 
+**Live Website:** [https://engineeralihaider751.github.io/](https://engineeralihaider751.github.io/)
+
 This Jekyll / AcademicPages site is built from the [zeynepduygutekler.github.io](https://github.com/zeynepduygutekler/zeynepduygutekler.github.io) template and populated with Muhammad Ali Haider's academic, research, and professional CV.
 
 ## Deploying to GitHub Pages
