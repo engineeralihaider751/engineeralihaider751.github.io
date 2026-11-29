@@ -16,6 +16,11 @@ Feel free to reach out regarding environmental health research, indoor air quali
 <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:20px; margin: 20px 0;">
 
   <div style="background:#fdf6f6; border-left:4px solid #8B0000; padding:20px; border-radius:6px;">
+    <h4 style="margin:0 0 12px 0; color:#8B0000;"><i class="fas fa-envelope"></i> Email</h4>
+    <p style="margin:0;"><a href="mailto:engineeralihaider751@gmail.com">engineeralihaider751@gmail.com</a></p>
+  </div>
+
+  <div style="background:#fdf6f6; border-left:4px solid #8B0000; padding:20px; border-radius:6px;">
     <h4 style="margin:0 0 12px 0; color:#8B0000;"><i class="fas fa-phone"></i> Mobile</h4>
     <p style="margin:0;"><a href="tel:+660929585317">(+66) 0929585317</a></p>
   </div>
