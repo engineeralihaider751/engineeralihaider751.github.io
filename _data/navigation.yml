@@ -1,0 +1,22 @@
+# main navigation links
+main:
+  - title: "About"
+    url: /
+
+  - title: "Experience"
+    url: /experience/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Conferences"
+    url: /conferences/
+
+  - title: "Awards"
+    url: /awards/
+
+  - title: "CV"
+    url: /cv/
