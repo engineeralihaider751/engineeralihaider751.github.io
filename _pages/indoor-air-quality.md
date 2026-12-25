@@ -7,6 +7,20 @@ permalink: /indoor-air-quality/
 
 <p>A selection of public resources for studying indoor pollutants, measuring exposure and improving ventilation.</p>
 
+{% assign health_chart = "https://ourworldindata.org/grapher/death-rates-from-indoor-air-pollution-gbd" %}
+<div id="health">
+  <h2>Household air pollution and health</h2>
+  <p>How has the health burden of burning solid fuels at home changed over time? Compare estimated deaths per 100,000 people from this source. The figures cover all ages and exclude other sources of indoor pollution.</p>
+  <nav aria-label="Health chart views">
+    <a target="iaq-health" href="{{ health_chart }}?tab=line&amp;country=OWID_WRL~PAK~THA&amp;embed=true">Pakistan, Thailand and the world</a>
+    <a target="iaq-health" href="{{ health_chart }}?tab=line&amp;country=PAK~IND~BGD~THA~VNM~IDN&amp;embed=true">Selected Asian countries</a>
+    <a target="iaq-health" href="{{ health_chart }}?tab=map&amp;embed=true">World map</a>
+  </nav>
+  <iframe name="iaq-health" title="Estimated deaths per 100,000 people attributed to household air pollution from solid fuels" src="{{ health_chart }}?tab=line&amp;country=OWID_WRL~PAK~THA&amp;embed=true" loading="lazy" allowfullscreen></iframe>
+  <p><small>Use the chart controls to choose other countries or years. <a href="{{ health_chart }}?tab=line&amp;country=OWID_WRL~PAK~THA">Open the full chart on Our World in Data</a>. Source: IHME, Global Burden of Disease (2025), processed by Our World in Data.</small></p>
+  <p>According to the <a href="https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health">World Health Organization</a>, household air pollution increases the risk of stroke, heart disease, chronic obstructive pulmonary disease, lung cancer and respiratory infections.</p>
+</div>
+
 <section id="library">
   <h2>Indoor Air Quality Library</h2>
   <div>
