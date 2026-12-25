@@ -8,6 +8,17 @@ permalink: /indoor-air-quality/
 <p>A selection of public resources for studying indoor pollutants, measuring exposure and improving ventilation.</p>
 
 <section>
+  <h2>Recent papers</h2>
+  <div>
+    <p id="paper-status" role="status">Checking Europe PMC for open access papers&hellip;</p>
+    <ol id="iaq-papers"></ol>
+    <a href="https://europepmc.org/search?query=TITLE%3A%22indoor%20air%20quality%22%20AND%20OPEN_ACCESS%3Ay%20sort_date%3Ay">Browse papers on Europe PMC</a>
+    <noscript><style>#paper-status { display:none; }</style></noscript>
+  </div>
+</section>
+<script src="{{ site.baseurl }}/assets/js/iaq-papers.js" defer></script>
+
+<section>
   <h2>Guidelines</h2>
   <div class="guide-covers">
     <a href="https://www.who.int/publications/i/item/9789289002134"><img src="{{ site.baseurl }}/images/who-indoor.jpg" width="159" height="240" alt="">WHO guidelines for indoor air quality: selected pollutants (2010)</a>

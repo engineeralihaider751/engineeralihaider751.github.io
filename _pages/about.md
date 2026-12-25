@@ -39,7 +39,11 @@ redirect_from:
       <li>How does exposure vary as people move between homes, schools and workplaces, and how well can sensors and models capture those differences?</li>
       <li>When do ventilation, filtration and source control work best across different climates and building types?</li>
     </ul>
-    <a href="{{ site.baseurl }}/publications/">View publications and theses &rarr;</a>
+    <nav class="research-links" aria-label="Academic profile">
+      <a href="{{ site.baseurl }}/education/">Education</a>
+      <a href="{{ site.baseurl }}/publications/">Publications</a>
+      <a href="{{ site.baseurl }}/projects/">Projects</a>
+    </nav>
   </div>
 </section>
 
