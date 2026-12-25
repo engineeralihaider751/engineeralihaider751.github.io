@@ -47,6 +47,10 @@ permalink: /publications/
       <p><em>EnvironmentAsia</em> 18(3), 2025, pp. 146&ndash;157<br>
       <a href="https://doi.org/10.14456/ea.2025.58">DOI 10.14456/ea.2025.58</a><br>
       Print ISSN 1906-1714 &middot; Online ISSN 2586-8861</p>
+      <figure style="max-width:524px; margin: 1.25em auto;">
+        <a href="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png"><img src="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png" width="524" height="350" alt="Front and back covers of EnvironmentAsia, volume 18, issue 3, featuring a globe centred on Asia" loading="lazy"></a>
+        <figcaption><small><em>EnvironmentAsia</em>, volume 18, issue 3 &middot; September 2025</small></figcaption>
+      </figure>
       <p>Based on my <a href="#masters">master's thesis at Thammasat University</a>, this paper examines how well outdoor measurements predict indoor air quality in four classrooms.</p>
       <h4>Results and neural networks</h4>
       <div class="study-figures">
