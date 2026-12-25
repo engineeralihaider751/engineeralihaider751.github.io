@@ -38,14 +38,14 @@ redirect_from:
   <h2>Publications</h2>
   <div>
     <article>
-      <h3><a href="https://doi.org/10.14456/ea.2025.58">Using Deep Artificial Neural Network to Predict Indoor Air Quality Index in Education Building</a></h3>
-      <strong>Muhammad Ali Haider</strong> and Arroon Ketsakorn<br>
-      <em>EnvironmentAsia</em> 18(3), 146&ndash;157 (2025) &middot; <a href="{{ site.baseurl }}/publications/#masters">Master&rsquo;s thesis</a>
-    </article>
-    <article>
       <h3><a href="{{ site.baseurl }}/publications/#hotels">Indoor pollutant exposure in Thai hotels</a></h3>
       Monte Carlo simulation of particulate matter and formaldehyde exposure.<br>
       <small>Scientific Reports &middot; Accepted 17 October 2026</small>
+    </article>
+    <article>
+      <h3><a href="https://doi.org/10.14456/ea.2025.58">Using Deep Artificial Neural Network to Predict Indoor Air Quality Index in Education Building</a></h3>
+      <strong>Muhammad Ali Haider</strong> and Arroon Ketsakorn<br>
+      <em>EnvironmentAsia</em> 18(3), 146&ndash;157 (2025) &middot; <a href="{{ site.baseurl }}/publications/#masters">Master&rsquo;s thesis</a>
     </article>
     <a href="{{ site.baseurl }}/publications/">All publications and thesis figures</a>
   </div>

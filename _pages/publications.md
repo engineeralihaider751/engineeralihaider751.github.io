@@ -40,24 +40,6 @@ permalink: /publications/
 <section id="publications">
   <h2>Publications</h2>
   <div>
-    <article id="classrooms">
-      <small>Journal article &middot; 2025</small>
-      <h3>Using Deep Artificial Neural Network to Predict Indoor Air Quality Index in Education Building</h3>
-      <p>Muhammad Ali Haider and Arroon Ketsakorn</p>
-      <p><em>EnvironmentAsia</em> 18(3), 2025, pp. 146&ndash;157<br>
-      <a href="https://doi.org/10.14456/ea.2025.58">DOI 10.14456/ea.2025.58</a><br>
-      Print ISSN 1906-1714 &middot; Online ISSN 2586-8861</p>
-      <figure style="max-width:524px; margin: 1.25em auto;">
-        <a href="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png"><img src="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png" width="524" height="350" alt="Front and back covers of EnvironmentAsia, volume 18, issue 3, featuring a globe centred on Asia" loading="lazy"></a>
-        <figcaption><small><em>EnvironmentAsia</em>, volume 18, issue 3 &middot; September 2025</small></figcaption>
-      </figure>
-      <p>Based on my <a href="#masters">master's thesis at Thammasat University</a>, this paper examines how well outdoor measurements predict indoor air quality in four classrooms.</p>
-      <h4>Results and neural networks</h4>
-      <div class="study-figures">
-        <figure><a href="{{ site.baseurl }}/images/iaqi/pollutants.png"><img src="{{ site.baseurl }}/images/iaqi/pollutants.png" alt="Box plots comparing indoor and outdoor PM1, PM2.5, PM10, carbon monoxide, ozone and nitrogen oxides." loading="lazy"></a><figcaption>Indoor and outdoor concentrations of six pollutants.</figcaption></figure>
-        <figure><a href="{{ site.baseurl }}/images/iaqi/networks.png"><img src="{{ site.baseurl }}/images/iaqi/networks.png" alt="Four neural networks with different environmental inputs and hidden layers, each predicting IAQI." loading="lazy"></a><figcaption>Four neural network architectures evaluated for IAQI prediction.</figcaption></figure>
-      </div>
-    </article>
     <article id="hotels">
       <small>Accepted 17 October 2026</small>
       <h3>Probabilistic Assessment of Indoor PM<sub>2.5</sub>, PM<sub>10</sub>, and Formaldehyde Exposure and Air Quality Index Classification in Thai Hotels Using Monte Carlo Simulation</h3>
@@ -90,6 +72,24 @@ permalink: /publications/
       <figure><a href="{{ site.baseurl }}/images/iaqi/hotel/sensitivity.png"><img src="{{ site.baseurl }}/images/iaqi/hotel/sensitivity.png" width="1518" height="694" loading="lazy" alt="Two bar charts comparing the relative influence of concentration, exposure time, exposure frequency and other model inputs"></a><figcaption>Concentration had the strongest influence in both models (66.9% and 73.9%), followed by exposure time (19.5% and 16.8%) and exposure frequency (13.1% and 8.9%).</figcaption></figure>
       <h4>Conclusions</h4>
       <p>Monte Carlo simulation helped identify when exposure could exceed guideline values. The findings support improving ventilation, controlling pollution sources and routinely monitoring indoor air quality in hotels.</p>
+    </article>
+    <article id="classrooms">
+      <small>Journal article &middot; 2025</small>
+      <h3>Using Deep Artificial Neural Network to Predict Indoor Air Quality Index in Education Building</h3>
+      <p>Muhammad Ali Haider and Arroon Ketsakorn</p>
+      <p><em>EnvironmentAsia</em> 18(3), 2025, pp. 146&ndash;157<br>
+      <a href="https://doi.org/10.14456/ea.2025.58">DOI 10.14456/ea.2025.58</a><br>
+      Print ISSN 1906-1714 &middot; Online ISSN 2586-8861</p>
+      <figure style="max-width:524px; margin: 1.25em auto;">
+        <a href="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png"><img src="{{ site.baseurl }}/images/iaqi/environmentasia-18-3.png" width="524" height="350" alt="Front and back covers of EnvironmentAsia, volume 18, issue 3, featuring a globe centred on Asia" loading="lazy"></a>
+        <figcaption><small><em>EnvironmentAsia</em>, volume 18, issue 3 &middot; September 2025</small></figcaption>
+      </figure>
+      <p>Based on my <a href="#masters">master's thesis at Thammasat University</a>, this paper examines how well outdoor measurements predict indoor air quality in four classrooms.</p>
+      <h4>Results and neural networks</h4>
+      <div class="study-figures">
+        <figure><a href="{{ site.baseurl }}/images/iaqi/pollutants.png"><img src="{{ site.baseurl }}/images/iaqi/pollutants.png" alt="Box plots comparing indoor and outdoor PM1, PM2.5, PM10, carbon monoxide, ozone and nitrogen oxides." loading="lazy"></a><figcaption>Indoor and outdoor concentrations of six pollutants.</figcaption></figure>
+        <figure><a href="{{ site.baseurl }}/images/iaqi/networks.png"><img src="{{ site.baseurl }}/images/iaqi/networks.png" alt="Four neural networks with different environmental inputs and hidden layers, each predicting IAQI." loading="lazy"></a><figcaption>Four neural network architectures evaluated for IAQI prediction.</figcaption></figure>
+      </div>
     </article>
   </div>
 </section>
