@@ -5,6 +5,27 @@ permalink: /projects/
 heading: Projects
 ---
 
+<section id="aeris-studio">
+  <h2>Current project</h2>
+  <div>
+    <h3>AERIS Studio</h3>
+    <p class="project-meta">Independent project &middot; In development &middot; No external funding</p>
+    <p>I'm developing a Windows application to study how air and pollutants move through buildings. The goal is to let researchers compare simulated concentrations with readings from sensors in the same rooms.</p>
+    <p>My first milestone is a desktop prototype with a 3D building viewer and a baseline airflow simulation. I use Claude and OpenAI Codex to assist with development.</p>
+    <figure class="aeris-map">
+      <figcaption>AERIS Studio &middot; Planned workflow</figcaption>
+      <ul>
+        <li><strong>Building and weather</strong>Define rooms, openings and outdoor conditions.</li>
+        <li><strong>DataLab</strong>Import sensor readings and map their locations.</li>
+        <li><strong>Building airflow</strong>Use CONTAM to model air exchange and average concentrations across zones.</li>
+        <li><strong>Room airflow</strong>Use OpenFOAM to model local airflow and particle concentrations within a room.</li>
+        <li><strong>Visualization</strong>Explore 3D airflow vectors, concentration maps and changes over time.</li>
+        <li><strong>Validation</strong>Compare model predictions with measurements at matching locations and times.</li>
+      </ul>
+    </figure>
+  </div>
+</section>
+
 <section>
   <h2>Research &amp; Field Projects</h2>
   <div>

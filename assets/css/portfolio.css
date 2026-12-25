@@ -182,3 +182,25 @@ body.profile {
 .ant-example { margin: 24px 0; }
 .ant-example figcaption { color: var(--muted); font-size: 16px; margin-top: 8px; }
 .ant-example img { cursor: zoom-in; }
+
+.aeris-map { margin: 26px 0 0; }
+.aeris-map figcaption { text-align: center; color: var(--accent); font-weight: 600; }
+.profile .aeris-map ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 44px;
+  padding: 18px 0 0;
+  margin: 0;
+  list-style: none;
+  background: linear-gradient(var(--rule),var(--rule)) center / 2px 100% no-repeat;
+}
+.profile .aeris-map li { position:relative; font-size:16px; margin:0; }
+.aeris-map strong { display:block; }
+.aeris-map li::before { content:""; position:absolute; top:12px; right:100%; width:22px; border-top:2px solid var(--rule); }
+.aeris-map li:nth-child(odd) { text-align:right; }
+.aeris-map li:nth-child(odd)::before { left:100%; }
+@media (max-width: 650px) {
+  .profile .aeris-map ul { grid-template-columns: 1fr; padding-left:22px; background-position:left; gap:14px; }
+  .aeris-map figcaption, .aeris-map li:nth-child(odd) { text-align:left; }
+  .aeris-map li:nth-child(odd)::before { left:auto; }
+}
