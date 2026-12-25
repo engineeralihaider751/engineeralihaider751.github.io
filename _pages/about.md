@@ -42,8 +42,6 @@ redirect_from:
   </div>
 </section>
 
-<button id="motion" type="button" hidden>Pause scrolling</button>
-
 <section class="tool-row">
   <h2 id="equipment">Equipment</h2>
   <div class="slider">
@@ -116,4 +114,4 @@ redirect_from:
   </div>
 </section>
 
-<script src="{{ site.baseurl }}/assets/js/profile-lists.js" defer></script>
+<script src="{{ site.baseurl }}/assets/js/profile-lists.js?v=2" defer></script>
