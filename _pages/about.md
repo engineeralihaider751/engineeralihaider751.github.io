@@ -42,6 +42,8 @@ redirect_from:
   </div>
 </section>
 
+<button id="motion" type="button" hidden>Pause scrolling</button>
+
 <section class="tool-row">
   <h2 id="equipment">Equipment</h2>
   <div class="slider">
@@ -102,27 +104,37 @@ redirect_from:
   <div class="slider">
     <button type="button" aria-label="Previous software" data-step="-1" hidden>&lsaquo;</button>
     <ul tabindex="0" aria-labelledby="software">
-      <li>Python</li>
-      <li>R</li>
-      <li>MATLAB</li>
-      <li>SPSS</li>
-      <li>WEKA</li>
-      <li>scikit-learn</li>
-      <li>TensorFlow</li>
-      <li>ggplot2</li>
-      <li>Plotly</li>
-      <li>Matplotlib</li>
-      <li>Excel</li>
-      <li>ANSYS Fluent</li>
-      <li>Rhino 3D</li>
-      <li>Grasshopper</li>
-      <li>Ladybug Tools</li>
-      <li>Honeybee</li>
-      <li>Word</li>
-      <li>PowerPoint</li>
-      <li>EndNote</li>
+      <li><img src="{{ site.baseurl }}/images/software/python.svg" alt="">Python</li>
+      <li><img src="{{ site.baseurl }}/images/software/r.svg" alt="">R</li>
+      <li><img src="{{ site.baseurl }}/images/software/matlab.svg" alt="">MATLAB</li>
+      <li><img src="{{ site.baseurl }}/images/software/spss.svg" alt="">SPSS</li>
+      <li><span aria-hidden="true">W</span>WEKA</li>
+      <li><img src="{{ site.baseurl }}/images/software/scikitlearn.svg" alt="">scikit-learn</li>
+      <li><img src="{{ site.baseurl }}/images/software/tensorflow.svg" alt="">TensorFlow</li>
+      <li><span aria-hidden="true">gg</span>ggplot2</li>
+      <li><img src="{{ site.baseurl }}/images/software/plotly.svg" alt="">Plotly</li>
+      <li><img src="{{ site.baseurl }}/images/software/matplotlib.svg" alt="">Matplotlib</li>
+      <li><span aria-hidden="true">X</span>Excel</li>
+      <li><span aria-hidden="true">AF</span>ANSYS Fluent</li>
+      <li><span aria-hidden="true">Rh</span>Rhino 3D</li>
+      <li><span aria-hidden="true">GH</span>Grasshopper</li>
+      <li><span aria-hidden="true">ANT</span>ANT for Grasshopper</li>
+      <li><span aria-hidden="true">CT</span>CONTAM</li>
+      <li><span aria-hidden="true">LB</span>Ladybug Tools</li>
+      <li><span aria-hidden="true">HB</span>Honeybee</li>
+      <li><span aria-hidden="true">W</span>Word</li>
+      <li><span aria-hidden="true">P</span>PowerPoint</li>
+      <li><span aria-hidden="true">EN</span>EndNote</li>
     </ul>
     <button type="button" aria-label="Next software" data-step="1" hidden>&rsaquo;</button>
+  </div>
+</section>
+
+<section>
+  <h2>Air quality guidelines</h2>
+  <div class="guide-covers">
+    <a href="https://www.who.int/publications/i/item/9789289002134"><img src="{{ site.baseurl }}/images/who-indoor.jpg" width="159" height="240" alt="">WHO guidelines for indoor air quality: selected pollutants (2010)</a>
+    <a href="https://www.who.int/publications/i/item/9789240034228"><img src="{{ site.baseurl }}/images/who-global.jpg" width="160" height="240" alt="">WHO global air quality guidelines (2021)</a>
   </div>
 </section>
 

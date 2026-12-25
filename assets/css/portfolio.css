@@ -137,3 +137,13 @@ body.profile {
   .slider button { display:none; }
   .profile .slider ul { flex-wrap:wrap; overflow:visible; }
 }
+
+#motion { margin-top:22px; background:none; border:none; color:var(--accent); font:inherit; font-size:16px; text-decoration:underline; cursor:pointer; }
+.profile .slider ul { scroll-snap-type:none; }
+.profile .slider li { display:flex; align-items:center; gap:9px; padding:6px; border-radius:4px; }
+.slider li:hover { background:#f7edf0; color:var(--accent); }
+.profile .slider img, .slider li span { width:34px; height:34px; object-fit:contain; flex:none; }
+.slider li span { display:grid; place-items:center; background:#f0e7eb; color:var(--accent); font-weight:bold; font-size:14px; border-radius:6px; }
+.guide-covers { display:grid; grid-template-columns:1fr 1fr; gap:24px; font-size:16px; }
+.profile .guide-covers img { max-width:140px; margin-bottom:12px; box-shadow:0 2px 7px #0002; }
+@media print { #motion { display:none; } }
