@@ -147,3 +147,35 @@ body.profile {
 .guide-covers { display:grid; grid-template-columns:1fr 1fr; gap:24px; font-size:16px; }
 .profile .guide-covers img { max-width:140px; margin-bottom:12px; box-shadow:0 2px 7px #0002; }
 @media print { #motion { display:none; } }
+
+.profile .slider .instrument {
+  display:block; position:relative; width:100%; height:136px;
+  background:white; overflow:hidden; margin-bottom:8px;
+}
+.profile .instrument img { position:absolute; max-width:none; height:auto; border-radius:0; }
+.profile .instrument.aqm img { width:240%; left:0; top:-15%; }
+.profile .instrument.gas img { width:100%; height:100%; object-fit:contain; }
+.profile .instrument.aero img { width:100%; top:-25%; }
+.profile .instrument.wolf img { width:155%; left:-53%; bottom:-10%; }
+.profile .slider li a { display:block; width:204px; text-align:center; font-size:16px; }
+.profile .slider [aria-labelledby="software"] li { position:relative; justify-content:center; width:112px; padding:12px 0 34px; }
+.profile .slider [aria-labelledby="software"] img { width:58px; height:58px; }
+.slider [aria-labelledby="software"] li:is(:hover,:focus)::after {
+  content:attr(aria-label); position:absolute; bottom:2px; font-size:12px;
+  line-height:1.2; text-align:center; color:var(--ink);
+}
+@media (prefers-reduced-motion:no-preference) {
+  .profile .slider img { transition:transform .2s; }
+  .profile .slider li:is(:hover,:focus-within) img { transform:scale(1.12); }
+}
+.skill-map { border-left:2px solid #d9c0c6; padding-left:24px; margin-left:6px; }
+.skill-map details { position:relative; padding:7px 0; }
+.skill-map details::before {
+  content:""; position:absolute; left:-26px; top:20px; width:18px;
+  border-top:2px solid #d9c0c6;
+}
+.skill-map details::after {
+  content:""; position:absolute; left:-30px; top:16px; width:10px;
+  height:10px; border-radius:50%; background:var(--accent);
+}
+.skill-map ul { font-size:16px; }

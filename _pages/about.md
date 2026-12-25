@@ -49,10 +49,10 @@ redirect_from:
   <div class="slider">
     <button type="button" aria-label="Previous equipment" data-step="-1" hidden>&lsaquo;</button>
     <ul tabindex="0" aria-labelledby="equipment">
-      <li>Aeroqual AQM 64 air monitor</li>
-      <li>GASMET GT5000 gas analyser</li>
-      <li>AeroCet 531S particle counter</li>
-      <li>GrayWolf particle monitor</li>
+      <li><a href="{{ site.baseurl }}/images/iaqi/monitor.png"><span class="instrument aqm"><img src="{{ site.baseurl }}/images/iaqi/monitor.png" alt=""></span>Aeroqual air monitor</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/gasmet.jpg"><span class="instrument gas"><img src="{{ site.baseurl }}/images/equipment/gasmet.jpg" alt=""></span>Gasmet GT5000</a></li>
+      <li><a href="{{ site.baseurl }}/images/iaqi/hotel/instruments.png"><span class="instrument aero"><img src="{{ site.baseurl }}/images/iaqi/hotel/instruments.png" alt=""></span>AeroCet 531S</a></li>
+      <li><a href="{{ site.baseurl }}/images/iaqi/instruments.png"><span class="instrument wolf"><img src="{{ site.baseurl }}/images/iaqi/instruments.png" alt=""></span>GrayWolf particle monitor</a></li>
     </ul>
     <button type="button" aria-label="Next equipment" data-step="1" hidden>&rsaquo;</button>
   </div>
@@ -60,42 +60,12 @@ redirect_from:
 
 <section class="tool-row">
   <h2 id="skills">Research and professional skills</h2>
-  <div class="slider">
-    <button type="button" aria-label="Previous skills" data-step="-1" hidden>&lsaquo;</button>
-    <ul tabindex="0" aria-labelledby="skills">
-      <li>Indoor air quality (IAQ) assessment</li>
-      <li>Indoor environmental quality (IEQ) assessment</li>
-      <li>Environmental sampling</li>
-      <li>Pollutant analysis</li>
-      <li>Real-time monitoring with calibrated instruments</li>
-      <li>Exposure and risk assessment</li>
-      <li>Multivariate regression</li>
-      <li>Hypothesis testing</li>
-      <li>Time-series modelling</li>
-      <li>Spatiotemporal analysis</li>
-      <li>Trend detection</li>
-      <li>Seasonal decomposition</li>
-      <li>Environmental prediction</li>
-      <li>Artificial neural networks (ANN)</li>
-      <li>Random forests</li>
-      <li>Gradient boosting</li>
-      <li>K-nearest neighbours (KNN)</li>
-      <li>Support vector regression (SVR)</li>
-      <li>Deep learning</li>
-      <li>P&amp;ID drafting and interpretation</li>
-      <li>Process flow diagram analysis</li>
-      <li>Parametric modelling</li>
-      <li>Environmental simulation</li>
-      <li>CFD and indoor airflow modelling</li>
-      <li>Pollutant dispersion in enclosed spaces</li>
-      <li>Process calculations</li>
-      <li>Material balances</li>
-      <li>Analytical and critical thinking</li>
-      <li>Attention to detail and data integrity</li>
-      <li>Scientific writing and technical communication</li>
-      <li>Time management and independent work</li>
-    </ul>
-    <button type="button" aria-label="Next skills" data-step="1" hidden>&rsaquo;</button>
+  <div class="skill-map">
+    <details><summary>Air quality and exposure</summary><ul><li>Indoor air quality (IAQ) assessment</li><li>Indoor environmental quality (IEQ) assessment</li><li>Environmental sampling</li><li>Pollutant analysis</li><li>Real-time monitoring with calibrated instruments</li><li>Exposure and risk assessment</li></ul></details>
+    <details><summary>Statistics and time series</summary><ul><li>Multivariate regression</li><li>Hypothesis testing</li><li>Time-series modelling</li><li>Spatiotemporal analysis</li><li>Trend detection</li><li>Seasonal decomposition</li></ul></details>
+    <details><summary>Machine learning</summary><ul><li>Environmental prediction</li><li>Artificial neural networks (ANN)</li><li>Random forests</li><li>Gradient boosting</li><li>K-nearest neighbours (KNN)</li><li>Support vector regression (SVR)</li><li>Deep learning</li></ul></details>
+    <details><summary>Engineering and simulation</summary><ul><li>P&amp;ID drafting and interpretation</li><li>Process flow diagram analysis</li><li>Parametric modelling</li><li>Environmental simulation</li><li>CFD and indoor airflow modelling</li><li>Pollutant dispersion in enclosed spaces</li><li>Process calculations</li><li>Material balances</li></ul></details>
+    <details><summary>Professional skills</summary><ul><li>Analytical and critical thinking</li><li>Attention to detail and data integrity</li><li>Scientific writing and technical communication</li><li>Time management and independent work</li></ul></details>
   </div>
 </section>
 
@@ -104,27 +74,27 @@ redirect_from:
   <div class="slider">
     <button type="button" aria-label="Previous software" data-step="-1" hidden>&lsaquo;</button>
     <ul tabindex="0" aria-labelledby="software">
-      <li><img src="{{ site.baseurl }}/images/software/python.svg" alt="">Python</li>
-      <li><img src="{{ site.baseurl }}/images/software/r.svg" alt="">R</li>
-      <li><img src="{{ site.baseurl }}/images/software/matlab.svg" alt="">MATLAB</li>
-      <li><img src="{{ site.baseurl }}/images/software/spss.svg" alt="">SPSS</li>
-      <li><span aria-hidden="true">W</span>WEKA</li>
-      <li><img src="{{ site.baseurl }}/images/software/scikitlearn.svg" alt="">scikit-learn</li>
-      <li><img src="{{ site.baseurl }}/images/software/tensorflow.svg" alt="">TensorFlow</li>
-      <li><span aria-hidden="true">gg</span>ggplot2</li>
-      <li><img src="{{ site.baseurl }}/images/software/plotly.svg" alt="">Plotly</li>
-      <li><img src="{{ site.baseurl }}/images/software/matplotlib.svg" alt="">Matplotlib</li>
-      <li><span aria-hidden="true">X</span>Excel</li>
-      <li><span aria-hidden="true">AF</span>ANSYS Fluent</li>
-      <li><span aria-hidden="true">Rh</span>Rhino 3D</li>
-      <li><span aria-hidden="true">GH</span>Grasshopper</li>
-      <li><span aria-hidden="true">ANT</span>ANT for Grasshopper</li>
-      <li><span aria-hidden="true">CT</span>CONTAM</li>
-      <li><span aria-hidden="true">LB</span>Ladybug Tools</li>
-      <li><span aria-hidden="true">HB</span>Honeybee</li>
-      <li><span aria-hidden="true">W</span>Word</li>
-      <li><span aria-hidden="true">P</span>PowerPoint</li>
-      <li><span aria-hidden="true">EN</span>EndNote</li>
+      <li tabindex="0" aria-label="Python"><img src="{{ site.baseurl }}/images/software/python.svg" alt="Python"></li>
+      <li tabindex="0" aria-label="R"><img src="{{ site.baseurl }}/images/software/r.svg" alt="R"></li>
+      <li tabindex="0" aria-label="MATLAB"><img src="{{ site.baseurl }}/images/software/matlab.svg" alt="MATLAB"></li>
+      <li tabindex="0" aria-label="SPSS"><img src="{{ site.baseurl }}/images/software/spss.svg" alt="SPSS"></li>
+      <li tabindex="0" aria-label="WEKA"><img src="{{ site.baseurl }}/images/software/weka-symbol.svg" alt="WEKA"></li>
+      <li tabindex="0" aria-label="scikit-learn"><img src="{{ site.baseurl }}/images/software/scikitlearn.svg" alt="scikit-learn"></li>
+      <li tabindex="0" aria-label="TensorFlow"><img src="{{ site.baseurl }}/images/software/tensorflow.svg" alt="TensorFlow"></li>
+      <li tabindex="0" aria-label="ggplot2"><img src="{{ site.baseurl }}/images/software/ggplot2.png" alt="ggplot2"></li>
+      <li tabindex="0" aria-label="Plotly"><img src="{{ site.baseurl }}/images/software/plotly.svg" alt="Plotly"></li>
+      <li tabindex="0" aria-label="Matplotlib"><img src="{{ site.baseurl }}/images/software/matplotlib.svg" alt="Matplotlib"></li>
+      <li tabindex="0" aria-label="Excel"><img src="{{ site.baseurl }}/images/software/excel.svg" alt="Excel"></li>
+      <li tabindex="0" aria-label="ANSYS Fluent"><img src="{{ site.baseurl }}/images/software/ansys-fluent-symbol.svg" alt="ANSYS Fluent"></li>
+      <li tabindex="0" aria-label="Rhino 3D"><img src="{{ site.baseurl }}/images/software/rhino-3d-symbol.svg" alt="Rhino 3D"></li>
+      <li tabindex="0" aria-label="Grasshopper"><img src="{{ site.baseurl }}/images/software/grasshopper-symbol.svg" alt="Grasshopper"></li>
+      <li tabindex="0" aria-label="ANT for Grasshopper"><img src="{{ site.baseurl }}/images/software/ant-for-grasshopper-symbol.svg" alt="ANT for Grasshopper"></li>
+      <li tabindex="0" aria-label="CONTAM"><img src="{{ site.baseurl }}/images/software/contam-symbol.svg" alt="CONTAM"></li>
+      <li tabindex="0" aria-label="Ladybug Tools"><img src="{{ site.baseurl }}/images/software/ladybug-tools-symbol.svg" alt="Ladybug Tools"></li>
+      <li tabindex="0" aria-label="Honeybee"><img src="{{ site.baseurl }}/images/software/honeybee-symbol.svg" alt="Honeybee"></li>
+      <li tabindex="0" aria-label="Word"><img src="{{ site.baseurl }}/images/software/word.svg" alt="Word"></li>
+      <li tabindex="0" aria-label="PowerPoint"><img src="{{ site.baseurl }}/images/software/powerpoint.svg" alt="PowerPoint"></li>
+      <li tabindex="0" aria-label="EndNote"><img src="{{ site.baseurl }}/images/software/endnote-symbol.svg" alt="EndNote"></li>
     </ul>
     <button type="button" aria-label="Next software" data-step="1" hidden>&rsaquo;</button>
   </div>
