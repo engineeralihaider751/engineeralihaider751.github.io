@@ -5,50 +5,55 @@ permalink: /conferences/
 heading: Conferences and presentations
 ---
 
-<section>
-  <h2>Conferences and Seminars</h2>
+<div class="project-list">
+<section id="pcd">
+  <div class="event-photo"><h2><span>9&ndash;11 April 2024</span>Air pollution control</h2><a href="{{ site.baseurl }}/images/conferences/pcd.png"><img src="{{ site.baseurl }}/images/conferences/pcd.png" alt="At the Pollution Control Department entrance" width="435" height="495"></a></div>
   <div>
-<div class="conf-card">
-
-  <div class="conf-body">
-    <h3>Seminar - Industrial Environmental &amp; Safety Management</h3>
-    <div class="conf-meta">18 Dec 2024 – 20 Dec 2024 &middot; Map Ta Phut Industrial Estate, Rayong, Thailand</div>
-    <ul class="conf-bullets">
-      <li>Analyzed management strategies for environmental safety, occupational health, and energy conservation across the Map Ta Phut Industrial Estate and Port.</li>
-      <li>Observed real-time data collection and analysis at the Environmental Quality Monitoring and Control Center (E:MC2).</li>
-      <li>Studied PTTLNG's corporate framework for sustainable development, quality control, and the practical application of Environmental Impact Assessment (EIA) mandates.</li>
-      <li>Examined emergency response protocols, safety services, and occupational health systems at the NPC Safety and Environmental Service (NPC S&amp;E) center.</li>
+    <h3>Pollution Control Department (PCD)</h3>
+    <p class="conf-meta">Ministry of Natural Resources and Environment, Thailand</p>
+    <ul>
+      <li>Attended a seminar on reducing air pollution and managing indoor air quality.</li>
+      <li>Studied how particulate matter, sulfur oxides, nitrogen oxides and volatile organic compounds affect public health and how to control their emissions.</li>
     </ul>
-  </div>
-</div>
-
-<div class="conf-card">
-
-  <div class="conf-body">
-    <h3>Seminar on Air Pollution Control and Management</h3>
-    <div class="conf-meta">9 Apr 2024 – 11 Apr 2024 &middot; Pollution Control Department (PCD), Ministry of Natural Resources and Environment, Thailand</div>
-    <ul class="conf-bullets">
-      <li>Attended a seminar focused on strategies for reducing air pollution emissions and improving air quality management.</li>
-      <li>Gained insights into latest technologies and policies on controlling particulate matter and gaseous pollutants such as SO<sub>x</sub>, NO<sub>x</sub>, and VOCs.</li>
-      <li>Engaged with experts on practical approaches including emission reduction, monitoring, and public health impacts.</li>
-    </ul>
-  </div>
-</div>
-
-<div class="conf-card">
-
-  <div class="conf-body">
-    <h3>Together for Clean Air: Air Pollution and Climate Solutions in Southeast Asia</h3>
-    <div class="conf-meta">8 Sep 2023 &middot; United Nations Conference, Bangkok, Thailand</div>
-    <ul class="conf-bullets">
-      <li>Attended the session commemorating the Fourth International Day of Clean Air for Blue Skies (IDCABS 2023).</li>
-      <li>Engaged with experts and stakeholders on regional air pollution and climate solutions, organized by Thailand's Hub of Talents on Air Pollution and Climate (HTAPC) and co-hosted by UNEP, UNESCAP, APCAP, and other international partners.</li>
-      <li>Expanded knowledge on air quality challenges and collaborative clean air initiatives in Southeast Asia.</li>
-    </ul>
-  </div>
-</div>
   </div>
 </section>
+<section id="map-ta-phut">
+  <h2><span>18&ndash;20 December 2024</span>Industrial safety</h2>
+  <div>
+    <h3>Map Ta Phut Industrial Estate</h3>
+    <p class="conf-meta">Rayong, Thailand</p>
+    <ul>
+      <li>Studied environmental safety and environmental impact assessment at the estate and observed real-time monitoring at the Environmental Quality Monitoring and Control Center (E:MC2).</li>
+      <li>Examined emergency response and occupational health procedures at NPC Safety &amp; Environmental Service.</li>
+    </ul>
+  </div>
+</section>
+<section id="clean-air">
+  <div class="event-photo"><h2><span>2023 and 2024</span>UN conference</h2><a href="{{ site.baseurl }}/images/conferences/panel.png"><img src="{{ site.baseurl }}/images/conferences/panel.png" alt="Panel discussing regional air quality maps and particulate forecasts" width="530" height="680"></a></div>
+  <div>
+    <h3>International Day of Clean Air for Blue Skies</h3>
+    <p class="conf-meta">Bangkok, Thailand</p>
+    <ul>
+      <li>Attended sessions on regional air pollution and climate solutions. The 8 September 2023 session was co-hosted by UNEP, UNESCAP and APCAP.</li>
+      <li>Discussed how countries across Southeast Asia can work together on clean air initiatives.</li>
+    </ul>
+  </div>
+</section>
+</div>
+<section class="event-gallery">
+  <h2 id="photos">More photos</h2>
+  <div class="slider">
+    <button type="button" aria-label="Previous photos" data-step="-1" hidden>&lsaquo;</button>
+    <ul tabindex="0" aria-labelledby="photos">
+      <li><a href="{{ site.baseurl }}/images/conferences/lab.png"><img src="{{ site.baseurl }}/images/conferences/lab.png" alt="Group standing behind laboratory instruments" width="583" height="474">Laboratory visit</a></li>
+      <li><a href="{{ site.baseurl }}/images/conferences/delegate.png"><img src="{{ site.baseurl }}/images/conferences/delegate.png" alt="Muhammad Ali Haider wearing a conference badge" width="386" height="531">Conference attendance</a></li>
+      <li><a href="{{ site.baseurl }}/images/conferences/thaioil.png"><img src="{{ site.baseurl }}/images/conferences/thaioil.png" alt="Welcome presentation for Thammasat University students at ThaiOil Refinery" width="788" height="477">ThaiOil Refinery visit, 9 July 2024</a></li>
+    </ul>
+    <button type="button" aria-label="Next photos" data-step="1" hidden>&rsaquo;</button>
+  </div>
+</section>
+
+<script src="{{ site.baseurl }}/assets/js/profile-lists.js?v=2" defer></script>
 
 <section>
   <h2>Selected Presentations</h2>

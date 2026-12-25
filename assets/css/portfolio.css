@@ -202,3 +202,16 @@ body.profile {
   .profile .project-list section { margin-top: 34px; padding-top: 22px; }
   .project-list h2 span { display: inline; margin-right: 12px; }
 }
+
+.profile .event-gallery .slider li { align-items:flex-start; }
+.profile .event-gallery .slider a { width:clamp(165px, 48vw, 238px); font-size:15px; }
+.profile .event-gallery .slider img { width:100%; height:205px; object-fit:contain; margin-bottom:9px; }
+.profile .event-gallery .slider li:is(:hover,:focus-within) img { transform:scale(1.035); }
+.profile .event-gallery .slider ul { gap:10px; }
+.event-photo a { display:block; margin-top:16px; max-width:205px; }
+.event-photo img { cursor:zoom-in; }
+.profile .event-gallery .slider a { width:clamp(165px, 48vw, 258px); }
+@media(max-width:760px) {
+  .event-photo { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:16px; }
+  .event-photo a { width:32%; flex-shrink:0; margin:0; }
+}
