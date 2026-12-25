@@ -5,12 +5,14 @@ permalink: /projects/
 heading: Projects
 ---
 
+<div class="project-list">
 <section id="aeris-studio">
-  <h2>Current project</h2>
+  <h2><span>Project 01</span>Current project</h2>
   <div>
-    <h3>AERIS Studio</h3>
-    <p class="project-meta"><strong>In development</strong> &middot; Solo project &middot; No external funding</p>
-    <p>For the past six months, I have been developing AERIS Studio independently. My goal is to build a Windows application that helps researchers compare indoor air quality simulations with sensor readings from the same rooms.</p>
+    <h3>AERIS Studio &mdash; Indoor Air Quality and Ventilation Simulation</h3>
+    <p>I'm building a Windows application to help researchers identify where indoor pollutants accumulate and test how changes to ventilation could reduce exposure.</p>
+    <p>The goal is to bring building models, weather data and sensor readings into one workspace. Researchers will be able to compare simulated airflow and pollutant levels across rooms, then check the predictions against measurements taken at the same places and times.</p>
+    <p class="project-meta"><strong>In development</strong> &middot; Six months of solo development &middot; No external funding</p>
     <table class="aeris-plan">
       <caption>Development plan</caption>
       <tbody>
@@ -24,7 +26,7 @@ heading: Projects
 </section>
 
 <section>
-  <h2>Research &amp; Field Projects</h2>
+  <h2><span>Project 02</span>Building simulation</h2>
   <div>
 <div class="project-card" id="grasshopper-ant">
   <h3>Indoor Air Quality Simulation of 50 Buildings Using Grasshopper and ANT</h3>
@@ -46,6 +48,12 @@ heading: Projects
   <p>Method and illustration reference &mdash; <a href="https://www.jialeishen.com/projects/1_project/">Jialei Shen, <em>CONTAM in ANT</em></a>.</p>
 </div>
 
+  </div>
+</section>
+
+<section>
+  <h2><span>Project 03</span>Field research</h2>
+  <div>
 <div class="project-card" id="hotel-air-quality">
   <h3>Indoor Air Quality in High-Rise Hotels in Bangkok</h3>
   <p>We measured airborne particles and formaldehyde in five-star hotels to assess potential exposure among guests and staff.</p>
@@ -55,7 +63,7 @@ heading: Projects
 </section>
 
 <section>
-  <h2>Industrial Environmental Engineering Project</h2>
+  <h2><span>Project 04</span>Industrial engineering</h2>
   <div>
 <div class="project-card">
   <h3>Environmental Compliance &amp; Risk Assessment — Production of Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>)</h3>
@@ -78,3 +86,4 @@ heading: Projects
 </div>
   </div>
 </section>
+</div>
