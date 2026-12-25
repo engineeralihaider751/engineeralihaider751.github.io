@@ -9,8 +9,11 @@ permalink: /indoor-air-quality/
 
 {% assign health_chart = "https://ourworldindata.org/grapher/death-rates-from-indoor-air-pollution-gbd" %}
 <div id="health">
-  <h2>Household air pollution and health</h2>
-  <p>How has the health burden of burning solid fuels at home changed over time? Compare estimated deaths per 100,000 people from this source. The figures cover all ages and exclude other sources of indoor pollution.</p>
+  <h2>Indoor air quality and health</h2>
+  <p>Inside homes, classrooms and workplaces, cooking smoke, dampness and mould, cleaning products and building materials can affect the air people breathe. Poor ventilation can allow pollutants to build up.</p>
+  <p>Possible symptoms include irritated eyes, nose or throat, headaches and fatigue. These symptoms can have many causes. <a href="https://www.epa.gov/indoor-air-quality-iaq/introduction-indoor-air-quality">Read the EPA guide to indoor air quality</a>.</p>
+  <h3>Indoor smoke from household solid fuels</h3>
+  <p>The graph compares estimated deaths per 100,000 people attributed to household air pollution from burning solid fuels. It covers all ages and only this source of indoor pollution. It does not measure outdoor air quality or individual buildings.</p>
   <nav aria-label="Health chart views">
     <a target="iaq-health" href="{{ health_chart }}?tab=line&amp;country=OWID_WRL~PAK~THA&amp;embed=true">Pakistan, Thailand and the world</a>
     <a target="iaq-health" href="{{ health_chart }}?tab=line&amp;country=PAK~IND~BGD~THA~VNM~IDN&amp;embed=true">Selected Asian countries</a>
