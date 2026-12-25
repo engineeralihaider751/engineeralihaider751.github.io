@@ -63,19 +63,33 @@ permalink: /publications/
       <h3>Probabilistic Assessment of Indoor PM<sub>2.5</sub>, PM<sub>10</sub>, and Formaldehyde Exposure and Air Quality Index Classification in Thai Hotels Using Monte Carlo Simulation</h3>
       <p>Arroon Ketsakorn (Corresponding Author), <span class="pub-me">Muhammad Ali Haider</span>, Rujipun Phangchandha, Ratchapong Chaiyadej, Jirataya Roemmontri</p>
       <p><em>Scientific Reports</em> &middot; Springer Nature</p>
-      <p>We assessed indoor air pollution in five-star hotels in Bangkok, Thailand.</p>
-      <ul>
-        <li><strong>Methods.</strong> We measured PM<sub>2.5</sub>, PM<sub>10</sub> and formaldehyde at 190 locations and used Monte Carlo simulation to estimate exposure.</li>
-        <li><strong>Findings.</strong> 84.7% of PM<sub>2.5</sub> measurements and 51% of PM<sub>10</sub> measurements exceeded WHO guideline values.</li>
-        <li><strong>Health risks.</strong> Formaldehyde was the main indoor air quality concern, although the estimated cancer risk was low.</li>
-        <li><strong>Recommendations.</strong> Improve ventilation, control pollution sources and monitor indoor air quality regularly.</li>
-      </ul>
-      <figure class="hotel-study">
-        <a class="hotel-photo" href="{{ site.baseurl }}/images/iaqi/hotels.png"><img src="{{ site.baseurl }}/images/iaqi/hotels.png" alt="Field measurements in Bangkok and the portable particle counter used in the study"></a>
-        <figcaption>Air quality monitoring and equipment at the study sites.</figcaption>
-        <a class="hotel-chart" href="{{ site.baseurl }}/images/iaqi/hotels.png"><img src="{{ site.baseurl }}/images/iaqi/hotels.png" alt="Relative influence of concentration, exposure time, exposure frequency and reference parameters in the two models"></a>
-        <figcaption>Concentration had the greatest relative influence in both models, at 66.9% and 73.9%. <a href="{{ site.baseurl }}/images/iaqi/hotels.png">View full study figure</a></figcaption>
-      </figure>
+      <div class="journal-mark"><a href="{{ site.baseurl }}/images/iaqi/hotel/journal.png"><img src="{{ site.baseurl }}/images/iaqi/hotel/journal.png" width="1048" height="184" loading="lazy" alt="Springer Nature SNAPP and Scientific Reports"></a></div>
+      <h4>Background</h4>
+      <p>Hotel guests and staff can spend long periods indoors. We assessed indoor air quality and potential health risks from particulate matter and formaldehyde in five-star hotels in Bangkok, Thailand.</p>
+      <h4>Methods</h4>
+      <p>In this cross-sectional study, we used calibrated direct-reading instruments at 190 locations to measure PM<sub>2.5</sub>, PM<sub>10</sub>, formaldehyde, temperature and relative humidity.</p>
+      <p>We ran 10,000 Monte Carlo iterations to examine how model inputs influenced pollutant concentrations, the Indoor Air Quality Index (IAQI), exposure concentrations, the Guideline Exceedance Ratio (GER) and Incremental Lifetime Cancer Risk (ILCR).</p>
+      <div class="hotel-fieldwork">
+        <figure><a href="{{ site.baseurl }}/images/iaqi/hotel/lobby.png"><img src="{{ site.baseurl }}/images/iaqi/hotel/lobby.png" width="773" height="393" loading="lazy" alt="Researcher checking a handheld instrument beside the hotel reception desk"></a><figcaption>Indoor air monitoring in a Bangkok hotel lobby.</figcaption></figure>
+        <figure><a href="{{ site.baseurl }}/images/iaqi/hotel/rooftop.png"><img src="{{ site.baseurl }}/images/iaqi/hotel/rooftop.png" width="571" height="553" loading="lazy" alt="Researcher checking instruments near rooftop equipment"></a><figcaption>Fieldwork on the hotel rooftop.</figcaption></figure>
+        <figure><a href="{{ site.baseurl }}/images/iaqi/hotel/instruments.png"><img src="{{ site.baseurl }}/images/iaqi/hotel/instruments.png" width="420" height="437" loading="lazy" alt="AeroCet 531S particle counter and monitoring equipment in a carrying case"></a><figcaption>Portable instruments used to measure airborne particles.</figcaption></figure>
+      </div>
+      <h4>Results</h4>
+      <p><strong>Measured concentrations.</strong> The World Health Organization (WHO) guideline values were exceeded in 84.7% of PM<sub>2.5</sub> measurements and 51.0% of PM<sub>10</sub> measurements.</p>
+      <table>
+        <caption>Indoor pollutant concentrations</caption>
+        <thead><tr><th scope="col">Pollutant</th><th scope="col">Reported mean</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">PM<sub>2.5</sub></th><td>21.81 &plusmn; 7.57 &micro;g/m&sup3;</td></tr>
+          <tr><th scope="row">PM<sub>10</sub></th><td>54.07 &plusmn; 32.24 &micro;g/m&sup3;</td></tr>
+          <tr><th scope="row">Formaldehyde</th><td>0.07 &plusmn; 0.05 ppm</td></tr>
+        </tbody>
+      </table>
+      <p>Formaldehyde and PM<sub>2.5</sub> had the highest mean IAQI scores, 76 and 72 respectively. Both fell in the moderate category.</p>
+      <p><strong>Simulated exposure.</strong> Under the assumed exposure scenario, mean GER values were below 1.0 for both particle sizes. Most estimated exposures fell below the corresponding WHO guidelines, although some higher-exposure scenarios exceeded them. The maximum estimated ILCR for formaldehyde was below 1.0 &times; 10<sup>&minus;6</sup>.</p>
+      <figure><a href="{{ site.baseurl }}/images/iaqi/hotel/sensitivity.png"><img src="{{ site.baseurl }}/images/iaqi/hotel/sensitivity.png" width="1518" height="694" loading="lazy" alt="Two bar charts comparing the relative influence of concentration, exposure time, exposure frequency and other model inputs"></a><figcaption>Concentration had the strongest influence in both models (66.9% and 73.9%), followed by exposure time (19.5% and 16.8%) and exposure frequency (13.1% and 8.9%).</figcaption></figure>
+      <h4>Conclusions</h4>
+      <p>Monte Carlo simulation helped identify when exposure could exceed guideline values. The findings support improving ventilation, controlling pollution sources and routinely monitoring indoor air quality in hotels.</p>
     </article>
   </div>
 </section>

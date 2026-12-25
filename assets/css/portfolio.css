@@ -102,12 +102,17 @@ body.profile {
   .study-figures img { aspect-ratio: auto; }
 }
 
-/* Display the photo and chart regions of the original 2845 x 1211 study figure. */
-.hotel-study { margin: 24px 0; }
-.hotel-study figcaption { font-size: 16px; color: var(--muted); margin: 8px 0 24px; text-align: center; }
-.hotel-photo, .hotel-chart { display: block; overflow: hidden; margin: auto; }
-.hotel-photo { aspect-ratio: 888 / 734; max-width: 440px; }
-.hotel-chart { aspect-ratio: 1518 / 694; }
-.profile .hotel-study img { max-width: none; cursor: zoom-in; }
-.profile .hotel-photo img { width: 320.383%; transform: translate(-14.903%, -39.389%); }
-.profile .hotel-chart img { width: 187.4177%; transform: translate(-46.643%, -1.569%); }
+#hotels .journal-mark { max-width: 380px; }
+#hotels h4 { margin: 24px 0 8px; }
+#hotels figure { margin: 0; }
+#hotels figcaption { font-size: 16px; color: var(--muted); margin-top: 8px; }
+.hotel-fieldwork { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.hotel-fieldwork figure:first-child { grid-column: 1 / -1; }
+#hotels table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+#hotels caption, #hotels th { text-align: left; }
+#hotels th, #hotels td { padding: 7px 0; border-bottom: 1px solid var(--rule); }
+#hotels tr > :last-child { text-align: right; }
+@media (max-width: 500px) {
+  .hotel-fieldwork { grid-template-columns: 1fr; }
+  #hotels table { font-size: 15px; }
+}
