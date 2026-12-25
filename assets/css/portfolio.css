@@ -264,3 +264,12 @@ body.profile {
 #health nav a { padding:7px 12px; border:1px solid var(--rule); border-radius:4px; }
 #health nav a:is(:focus,:hover) { border-color:var(--accent); }
 #health iframe { display:block; width:100%; height:clamp(560px,75vh,720px); border:0; margin-bottom:12px; }
+
+#room fieldset { margin:0; border:1px solid var(--rule); padding:16px; min-width:0; }
+#room legend, #room-results strong { color:var(--accent); font-weight:600; display:block; }
+.room-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:14px; margin-bottom:16px; }
+#room fieldset, #room select, #room input, #room button { font:16px/1.5 "Segoe UI",Arial,sans-serif; }
+#room input, #room select { display:block; box-sizing:border-box; width:100%; padding:9px; border:1px solid var(--muted); background:white; color:inherit; margin-top:4px; }
+.profile .room-link, #room button { display:inline-block; color:white; background:var(--accent); border:0; border-radius:4px; padding:10px 16px; cursor:pointer; text-decoration:none; }
+#room-results { margin-top:20px; border-left:3px solid var(--accent); padding:16px; background:#faf7f8; }
+#room-results p:last-child { margin:0; }

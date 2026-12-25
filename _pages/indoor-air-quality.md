@@ -7,6 +7,8 @@ permalink: /indoor-air-quality/
 
 <p>A selection of public resources for studying indoor pollutants, measuring exposure and improving ventilation.</p>
 
+<p><a class="room-link" href="{{ site.baseurl }}/indoor-air-quality/calculators/">Calculate air changes, ventilation and air cleaner size &rarr;</a></p>
+
 {% assign health_chart = "https://ourworldindata.org/grapher/death-rates-from-indoor-air-pollution-gbd" %}
 <div id="health">
   <h2>Indoor air quality and health</h2>
