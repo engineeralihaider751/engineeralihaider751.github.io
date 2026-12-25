@@ -178,3 +178,7 @@ body.profile {
   height:10px; border-radius:50%; background:var(--accent);
 }
 .skill-map ul { font-size:16px; }
+
+.ant-example { margin: 24px 0; }
+.ant-example figcaption { color: var(--muted); font-size: 16px; margin-top: 8px; }
+.ant-example img { cursor: zoom-in; }

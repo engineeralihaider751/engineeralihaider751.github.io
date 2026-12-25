@@ -8,6 +8,26 @@ heading: Projects
 <section>
   <h2>Research &amp; Field Projects</h2>
   <div>
+<div class="project-card" id="grasshopper-ant">
+  <h3>Indoor Air Quality Simulation of 50 Buildings Using Grasshopper and ANT</h3>
+  <p>The project aims to identify buildings and individual zones where ventilation changes could reduce exposure to indoor pollutants.</p>
+  <h4>Simulation approach</h4>
+  <ul>
+    <li>Combine meteorological data with building geometry, openings, occupancy and ventilation settings for 50 buildings.</li>
+    <li>Use ANT for Grasshopper to simulate airflow and indoor pollutant concentrations across zones in CONTAM.</li>
+    <li>Compare buildings and zones using time-series graphs, contour maps and animations to identify potential air quality problems and guide ventilation improvements.</li>
+  </ul>
+  <figure class="ant-example">
+    <a href="{{ site.baseurl }}/images/iaqi/ant-workflow.png"><img src="{{ site.baseurl }}/images/iaqi/ant-workflow.png" alt="Rhino geometry, zones, ventilation, pollutants and weather inputs feed a CONTAM simulation through ANT." width="1048" height="619" loading="lazy"></a>
+    <figcaption>ANT workflow linking Rhino building geometry to CONTAM simulations and Grasshopper visualizations.</figcaption>
+  </figure>
+  <figure class="ant-example">
+    <a href="{{ site.baseurl }}/images/iaqi/ant-zones.png"><img src="{{ site.baseurl }}/images/iaqi/ant-zones.png" alt="Seven stacked line graphs of simulated PM2.5 concentrations over January, one for each building zone." width="925" height="733" loading="lazy"></a>
+    <figcaption>Example of a seven-zone comparison. Each line shows how PM<sub>2.5</sub> concentrations change over time in one zone.</figcaption>
+  </figure>
+  <p>Method and illustration reference &mdash; <a href="https://www.jialeishen.com/projects/1_project/">Jialei Shen, <em>CONTAM in ANT</em></a>.</p>
+</div>
+
 <div class="project-card">
   <h3>Assessment of Indoor Air Quality of Indoor Air Pollutants in High-Rise Hotels, Bangkok, Thailand</h3>
   <p class="project-meta">
