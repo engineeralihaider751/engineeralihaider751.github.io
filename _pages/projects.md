@@ -9,20 +9,17 @@ heading: Projects
   <h2>Current project</h2>
   <div>
     <h3>AERIS Studio</h3>
-    <p class="project-meta">Independent project &middot; In development &middot; No external funding</p>
-    <p>I'm developing a Windows application to study how air and pollutants move through buildings. The goal is to let researchers compare simulated concentrations with readings from sensors in the same rooms.</p>
-    <p>My first milestone is a desktop prototype with a 3D building viewer and a baseline airflow simulation. I use Claude and OpenAI Codex to assist with development.</p>
-    <figure class="aeris-map">
-      <figcaption>AERIS Studio &middot; Planned workflow</figcaption>
-      <ul>
-        <li><strong>Building and weather</strong>Define rooms, openings and outdoor conditions.</li>
-        <li><strong>DataLab</strong>Import sensor readings and map their locations.</li>
-        <li><strong>Building airflow</strong>Use CONTAM to model air exchange and average concentrations across zones.</li>
-        <li><strong>Room airflow</strong>Use OpenFOAM to model local airflow and particle concentrations within a room.</li>
-        <li><strong>Visualization</strong>Explore 3D airflow vectors, concentration maps and changes over time.</li>
-        <li><strong>Validation</strong>Compare model predictions with measurements at matching locations and times.</li>
-      </ul>
-    </figure>
+    <p class="project-meta"><strong>In development</strong> &middot; Solo project &middot; No external funding</p>
+    <p>For the past six months, I have been developing AERIS Studio independently. My goal is to build a Windows application that helps researchers compare indoor air quality simulations with sensor readings from the same rooms.</p>
+    <table class="aeris-plan">
+      <caption>Development plan</caption>
+      <tbody>
+        <tr><th scope="row">Current work</th><td>Develop a desktop prototype with a 3D building viewer and a baseline airflow simulation. I use Claude and OpenAI Codex for coding assistance.</td></tr>
+        <tr><th scope="row">Planned inputs</th><td>Combine building geometry and weather data with sensor readings mapped to rooms.</td></tr>
+        <tr><th scope="row">Planned modelling</th><td>Use CONTAM to model airflow between zones and OpenFOAM to study how air and pollutants move within each room.</td></tr>
+        <tr><th scope="row">Validation goal</th><td>Visualize airflow and pollutant concentrations in 3D, then compare predictions with measurements at matching locations and times.</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
