@@ -3,14 +3,14 @@ main:
   - title: "About"
     url: /
 
-  - title: "Experience"
-    url: /experience/
+  - title: "Publications"
+    url: /publications/
 
   - title: "Projects"
     url: /projects/
 
-  - title: "Publications"
-    url: /publications/
+  - title: "Experience"
+    url: /experience/
 
   - title: "Conferences"
     url: /conferences/

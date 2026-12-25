@@ -8,53 +8,70 @@ redirect_from:
   - /about.html
 ---
 
-<div class="intro">
+<div class="bio">
   <div>
-    <small>Environmental health &nbsp; / &nbsp; Bangkok, Thailand</small>
-    <h1>Muhammad Ali Haider</h1>
-    <p>I study indoor air quality and human exposure to pollutants. For my master's thesis at Thammasat University, I trained a neural network to predict classroom air quality from outdoor measurements.</p>
-    <p>I'm a chemical engineer and a Trust &amp; Safety Associate at Accenture in Bangkok, where I test and evaluate language models.</p>
+    <h1>{{ site.title }}</h1>
+    <p>Environmental health &amp; chemical engineering<br>Bangkok, Thailand</p>
     <div class="links">
-      <a href="{{ site.baseurl }}/cv/">Curriculum vitae</a>
+      <a href="{{ site.baseurl }}/cv/">CV (PDF)</a>
       <a href="{{ site.author.googlescholar }}">Google Scholar</a>
       <a href="mailto:{{ site.author.email }}">Email</a>
-      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
     </div>
   </div>
-  <img src="{{ site.baseurl }}/images/haider.webp" width="900" height="1200" alt="Muhammad Ali Haider outdoors">
+  <img src="{{ site.baseurl }}/images/haider.webp" width="132" height="158" alt="Muhammad Ali Haider">
 </div>
 
 <section>
-  <h2>Selected research</h2>
+  <h2>Research interests</h2>
+  <div>Indoor air quality, exposure assessment, neural networks and Monte Carlo simulation.</div>
+</section>
+
+<section>
+  <h2>Education</h2>
   <div>
-    <article>
-      <small>EnvironmentAsia &nbsp; / &nbsp; 2025</small>
-      <h3><a href="{{ site.baseurl }}/publications/#classrooms">Predicting air quality in university classrooms</a></h3>
-      <p>We collected 960 measurements across four classrooms to test whether a neural network could estimate the indoor air quality index from outdoor pollutant levels.</p>
-      <a href="https://doi.org/10.14456/ea.2025.58">Read the article</a> &middot; <a href="{{ site.baseurl }}/publications/#masters">Master's thesis</a>
-    </article>
-    <article>
-      <small>Manuscript in review</small>
-      <h3><a href="{{ site.baseurl }}/publications/#hotels">Indoor pollutant exposure in Thai hotels</a></h3>
-      <p>We used Monte Carlo simulations to estimate exposure to fine particles and formaldehyde in hotel rooms.</p>
-    </article>
-    <a href="{{ site.baseurl }}/publications/">All publications &rarr;</a>
+    <article><strong>M.Sc. in Occupational and Environmental Health</strong><br>Thammasat University, Thailand &middot; 2025</article>
+    <article><strong>B.Sc. in Chemical Engineering</strong><br>University of Engineering and Technology, Lahore &middot; 2021</article>
   </div>
 </section>
 
 <section>
-  <h2>Education &amp; training</h2>
+  <h2>Publications</h2>
   <div>
-    <p><strong>M.Sc. in Occupational and Environmental Health</strong><br>Thammasat University, Thailand &middot; 2023&ndash;2025<br>Thammasat International Student Recruitment Scholarship</p>
-    <p><strong>International General Certificate in Occupational Health and Safety</strong><br>NEBOSH &middot; 2022</p>
-    <p><strong>B.Sc. in Chemical Engineering</strong><br>University of Engineering and Technology, Lahore &middot; 2017&ndash;2021</p>
-    <p>Registered professional engineer, Pakistan Engineering Council</p>
+    <article>
+      <h3><a href="https://doi.org/10.14456/ea.2025.58">Using Deep Artificial Neural Network to Predict Indoor Air Quality Index in Education Building</a></h3>
+      <strong>Muhammad Ali Haider</strong> and Arroon Ketsakorn<br>
+      <em>EnvironmentAsia</em> 18(3), 146&ndash;157 (2025) &middot; <a href="{{ site.baseurl }}/publications/#masters">Master&rsquo;s thesis</a>
+    </article>
+    <article>
+      <h3><a href="{{ site.baseurl }}/publications/#hotels">Indoor pollutant exposure in Thai hotels</a></h3>
+      Monte Carlo simulation of particulate matter and formaldehyde exposure.<br>
+      <small>Manuscript in review &middot; Scientific Reports</small>
+    </article>
+    <a href="{{ site.baseurl }}/publications/">All publications and thesis figures</a>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div>
+    <strong>Trust and Safety Associate</strong><br>Accenture Solution Inc., Bangkok &middot; 2025&ndash;present<br>
+    <a href="{{ site.baseurl }}/experience/">Full experience</a>
+  </div>
+</section>
+
+<section>
+  <h2>Qualifications</h2>
+  <div>
+    <article>NEBOSH International General Certificate in Occupational Health and Safety &middot; 2022</article>
+    <article>Registered professional engineer, Pakistan Engineering Council</article>
+    <a href="{{ site.baseurl }}/awards/">Scholarships and certifications</a>
   </div>
 </section>
 
 <section>
   <h2>Profiles</h2>
   <div class="links">
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
     <a href="{{ site.author.orcid }}">ORCID</a>
     <a href="{{ site.author.researchgate }}">ResearchGate</a>
     <a href="https://www.webofscience.com/wos/author/record/LDE-9086-2024">Web of Science</a>

@@ -7,10 +7,12 @@
 </head>
 <body class="profile">
   <header>
-    <a class="monogram" href="{{ site.baseurl }}/" aria-label="{{ site.title }} home">{{ site.title }}</a>
+    <a class="monogram" href="{{ site.baseurl }}/" aria-label="{{ site.title }} home">Curriculum vitae</a>
     <nav aria-label="Main">
       {% for link in site.data.navigation.main %}
+      {% unless link.url == "/" %}
       <a href="{{ site.baseurl }}{{ link.url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endunless %}
       {% endfor %}
     </nav>
   </header>
@@ -18,7 +20,7 @@
     {% if page.heading %}<h1>{{ page.heading }}</h1>{% endif %}
     {{ content }}
   </main>
-  <footer><a href="{{ site.baseurl }}/contact/">Contact</a>
+  <footer><a href="{{ site.baseurl }}/">Home</a><a href="{{ site.baseurl }}/contact/">Contact</a>
     <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
   </footer>
   {% include analytics.html %}

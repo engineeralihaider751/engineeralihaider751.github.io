@@ -5,8 +5,9 @@ permalink: /awards/
 heading: Honours, awards and certifications
 ---
 
-<h2>Honours &amp; Awards</h2>
-
+<section>
+  <h2>Honours &amp; Awards</h2>
+  <div>
 <div class="aw-card honour">
 
   <div class="aw-body">
@@ -33,9 +34,12 @@ heading: Honours, awards and certifications
     <div class="aw-desc">Recognized as a registered professional engineer, demonstrating compliance with national engineering education and professional standards.</div>
   </div>
 </div>
+  </div>
+</section>
 
-<h2>Certifications</h2>
-
+<section>
+  <h2>Certifications</h2>
+  <div>
 <div class="aw-card">
 
   <div class="aw-body">
@@ -51,3 +55,5 @@ heading: Honours, awards and certifications
     <div class="aw-venue">National Examination Board in Occupational Safety and Health (NEBOSH) &middot; 8 Nov 2022</div>
   </div>
 </div>
+  </div>
+</section>

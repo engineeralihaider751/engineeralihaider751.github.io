@@ -5,6 +5,9 @@ permalink: /experience/
 heading: Experience
 ---
 
+<section>
+  <h2>Employment</h2>
+  <div>
 <!-- Accenture -->
 <div class="exp-card">
   <div class="exp-body">
@@ -90,9 +93,12 @@ heading: Experience
       </div></details>
   </div>
 </div>
+  </div>
+</section>
 
-<h2>Volunteering</h2>
-
+<section>
+  <h2>Volunteering</h2>
+  <div>
 <div class="exp-card">
   <div class="exp-body">
     <h3>International Youth Volunteer Program</h3>
@@ -108,9 +114,12 @@ heading: Experience
     </ul>
   </div>
 </div>
+  </div>
+</section>
 
-<h2>Skills &amp; Technical Proficiencies</h2>
-
+<section>
+  <h2>Skills &amp; Technical Proficiencies</h2>
+  <div>
 <div class="service-grid">
 
   <div class="service-box">
@@ -154,9 +163,12 @@ heading: Experience
   </div>
 
 </div>
+  </div>
+</section>
 
-<h2>Language Skills</h2>
-
+<section>
+  <h2>Language Skills</h2>
+  <div>
 <div class="service-grid">
   <div class="service-box">
     <div class="service-box-title">Languages</div>
@@ -174,3 +186,5 @@ heading: Experience
     </div>
   </div>
 </div>
+  </div>
+</section>

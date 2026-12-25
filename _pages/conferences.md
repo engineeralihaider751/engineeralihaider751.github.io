@@ -5,8 +5,9 @@ permalink: /conferences/
 heading: Conferences and presentations
 ---
 
-<h2>Conferences and Seminars</h2>
-
+<section>
+  <h2>Conferences and Seminars</h2>
+  <div>
 <div class="conf-card">
 
   <div class="conf-body">
@@ -46,9 +47,12 @@ heading: Conferences and presentations
     </ul>
   </div>
 </div>
+  </div>
+</section>
 
-<h2>Selected Presentations</h2>
-
+<section>
+  <h2>Selected Presentations</h2>
+  <div>
 <div class="conf-card">
 
   <div class="conf-body">
@@ -84,3 +88,5 @@ heading: Conferences and presentations
     </ul>
   </div>
 </div>
+  </div>
+</section>

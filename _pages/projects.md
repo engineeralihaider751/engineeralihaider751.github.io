@@ -5,8 +5,9 @@ permalink: /projects/
 heading: Projects
 ---
 
-## Research &amp; Field Projects
-
+<section>
+  <h2>Research &amp; Field Projects</h2>
+  <div>
 <div class="project-card">
   <h3>Assessment of Indoor Air Quality of Indoor Air Pollutants in High-Rise Hotels, Bangkok, Thailand</h3>
   <p class="project-meta">
@@ -30,9 +31,12 @@ heading: Projects
     </div>
   </div>
 </div>
+  </div>
+</section>
 
-## Academic Theses
-
+<section>
+  <h2>Academic Theses</h2>
+  <div>
 <div class="project-card">
   <h3>Rapid Prediction of Indoor Air Quality Index Using Artificial Neural Network (ANN) in Educational Spaces: A Case Study of University in Thailand</h3>
   <p class="project-meta">
@@ -72,9 +76,12 @@ heading: Projects
     </div>
   </div>
 </div>
+  </div>
+</section>
 
-## Industrial Environmental Engineering Project
-
+<section>
+  <h2>Industrial Environmental Engineering Project</h2>
+  <div>
 <div class="project-card">
   <h3>Environmental Compliance &amp; Risk Assessment — Production of Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>)</h3>
   <p class="project-meta">
@@ -94,3 +101,5 @@ heading: Projects
     </div>
   </div>
 </div>
+  </div>
+</section>

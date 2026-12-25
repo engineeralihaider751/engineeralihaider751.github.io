@@ -16,53 +16,61 @@ body, .masthead, .greedy-nav, .greedy-nav .visible-links { background: var(--pap
 .page__title { font-size: 2.6em; }
 .author__avatar img { border-radius: 0; padding: 0; border: none; }
 .pub-title[id] { scroll-margin-top: 5rem; }
-.profile {
-  --ink: #182431;
-  --accent: #154e78;
-  --rule: #cbd4dc;
-  --muted: #435568;
-  --book: Georgia, "Times New Roman", serif;
-  background: #fff;
-  color: var(--ink);
+body.profile {
+  --accent: #85283d;
+  --muted: #46576a;
+  --rule: #bdb7b8;
+  background: white;
+  color: #192837;
+  width: min(90%, 930px);
   margin: auto;
-  width: min(90%, 1020px);
-  font: 18px/1.62 "Segoe UI", Arial, sans-serif;
+  padding: 36px 0 60px;
+  font: 18px/1.58 "Segoe UI", Arial, sans-serif;
   overflow-wrap: anywhere;
 }
-.profile main { max-width: 790px; margin: 42px auto 64px; }
-.profile a, .profile summary { color: var(--accent); text-underline-offset: .18em; }
-.profile a:hover { text-decoration-thickness: 2px; }
-.profile :focus-visible { outline: 3px solid #2671ac; outline-offset: 4px; }
+.profile a, .profile summary { color: var(--accent); text-underline-offset: 4px; }
+.profile a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.profile :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .profile :target { scroll-margin-top: 20px; }
 .profile header, .profile footer, .profile nav, .profile .links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 20px;
+  gap: 10px 22px;
   font-size: 16px;
 }
-.profile header, .profile footer { justify-content: space-between; padding: 24px 0; }
-.profile header { border-bottom: 2px solid var(--accent); }
-.profile footer { border-top: 1px solid var(--rule); }
-.profile .monogram { font: bold 23px var(--book); }
-.profile header a { color: var(--ink); text-decoration: none; }
-.profile header a:hover, .profile [aria-current] { text-decoration: underline; color: var(--accent); }
-.profile [aria-current] { font-weight: 600; }
-.profile h1, .profile h2 { font: bold clamp(32px,4vw,40px)/1.2 var(--book); margin: 0 0 20px; }
-.profile h2 { font-size: 28px; color: #193c58; border-bottom: 1px solid var(--rule); padding-bottom: 7px; margin: 34px 0 19px; }
-.profile h3 { font-size: 21px; line-height: 1.38; margin: 5px 0 8px; }
-.profile p { margin: 0 0 .85em; }
+.profile header, .profile footer { justify-content: space-between; }
+.profile header { padding-bottom: 22px; border-bottom: 3px solid var(--accent); gap: 16px; }
+.profile footer { margin-top: 42px; padding-top: 20px; border-top: 1px solid var(--rule); }
+.profile .monogram { font: bold 19px Georgia, serif; }
+.profile header a { text-decoration: none; }
+.profile [aria-current] { text-decoration: underline; font-weight: 600; }
+.profile h1 { font: bold 38px/1.22 Georgia, serif; margin: 36px 0 15px; }
+.profile h2 { color: var(--accent); font-size: 20px; line-height: 1.22; margin: 0; }
+.profile h3 { font-size: 21px; line-height: 1.22; margin: 0 0 15px; }
+.profile p { margin: 0 0 15px; }
+.profile section {
+  display: grid;
+  grid-template-columns: 185px minmax(0,1fr);
+  gap: 24px;
+  border-top: 1px solid var(--rule);
+  padding-top: 22px;
+  margin-top: 24px;
+}
+.profile .bio { display: flex; justify-content: space-between; gap: 24px; margin: 36px 0; }
+.profile .bio h1 { margin-top: 0; }
+.profile .bio img { width: 132px; height: 158px; object-fit: cover; }
 .profile ul { margin: .65em 0; padding-left: 1.3em; }
 .profile li { margin-bottom: .38em; }
 .profile small, .exp-date, .aw-venue, .conf-meta, .project-meta, .course-list, .skill-tags {
   color: var(--muted); font-size: 16px; line-height: 1.55;
 }
-.profile small, .exp-uni, .project-badge, .service-box-title { font-weight: 600; }
-.profile .intro { display: grid; grid-template-columns: 1fr 168px; gap: 32px; }
-.profile .intro h1 { margin: 5px 0 15px; }
+.exp-uni, .project-badge, .service-box-title { font-weight: 600; }
 .profile img { width: 100%; height: auto; display: block; }
-.profile article, .exp-card, .aw-card, .conf-card, .project-card, .service-box { margin-bottom: 26px; }
-.profile article + article, .exp-card + .exp-card, .aw-card + .aw-card, .conf-card + .conf-card, .project-card + .project-card {
+.profile main > .bio + section { margin-top: 0; }
+.profile article { margin: 0 0 18px; }
+.exp-card, .aw-card, .conf-card, .project-card, .service-box { margin-bottom: 26px; }
+.research article + article, .exp-card + .exp-card, .aw-card + .aw-card, .conf-card + .conf-card, .project-card + .project-card {
   border-top: 1px solid var(--rule); padding-top: 22px;
 }
 .exp-body { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; }
@@ -73,20 +81,15 @@ body, .masthead, .greedy-nav, .greedy-nav .visible-links { background: var(--pap
 .profile summary { cursor: pointer; font-size: 17px; font-weight: 600; }
 .profile details[open] summary { margin-bottom: 12px; }
 .profile iframe { border: 1px solid var(--rule); box-sizing: border-box; }
-@media (max-width: 700px) {
-  .profile { font-size: 17px; }
-  .profile main { margin: 26px auto 40px; }
-  .profile header, .profile nav, .profile .links { gap: 7px 15px; }
-  .profile header { padding: 17px 0; }
-  .profile .intro { grid-template-columns: 1fr min(24%,76px); gap: 12px; }
-  .profile .intro > div { display: contents; }
-  .profile .intro > div > * { grid-column: 1 / -1; }
-  .profile .intro small { display: block; font-size: 15px; }
-  .profile .intro h1 { font-size: 30px; grid-column: 1; align-self: center; margin: 0; }
-  .profile .intro img { grid-area: 2 / 2; }
+@media (max-width: 760px) {
+  body.profile { padding-top: 24px; font-size: 17px; }
+  .profile nav { gap: 8px 15px; }
+  .profile section { display: block; }
+  .profile h2 { margin-bottom: 15px; }
+  .profile h1 { font-size: 30px; }
+  .profile .bio { gap: 10px; }
+  .profile .bio img { width: 80px; height: 106px; }
   .exp-body { display: block; }
-  .profile h2 { font-size: 25px; }
-  .profile h3 { font-size: 20px; }
 }
 .study-figures { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 18px; }
 .study-figures figure { margin: 0; }
