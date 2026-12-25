@@ -11,11 +11,12 @@ redirect_from:
 <div class="intro">
   <div>
     <small>Environmental health &nbsp; / &nbsp; Bangkok, Thailand</small>
-    <h1>Muhammad<br>Ali Haider</h1>
-    <p>I study the air people breathe indoors. At Thammasat University, I used outdoor pollution measurements to predict air quality inside classrooms.</p>
+    <h1>Muhammad Ali Haider</h1>
+    <p>I study indoor air quality and human exposure to pollutants. For my master's thesis at Thammasat University, I trained a neural network to predict classroom air quality from outdoor measurements.</p>
     <p>I'm a chemical engineer and a Trust &amp; Safety Associate at Accenture in Bangkok, where I test and evaluate language models.</p>
     <div class="links">
       <a href="{{ site.baseurl }}/cv/">Curriculum vitae</a>
+      <a href="{{ site.author.googlescholar }}">Google Scholar</a>
       <a href="mailto:{{ site.author.email }}">Email</a>
       <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
     </div>
@@ -30,6 +31,7 @@ redirect_from:
       <small>EnvironmentAsia &nbsp; / &nbsp; 2025</small>
       <h3><a href="{{ site.baseurl }}/publications/#classrooms">Predicting air quality in university classrooms</a></h3>
       <p>We collected 960 measurements across four classrooms to test whether a neural network could estimate the indoor air quality index from outdoor pollutant levels.</p>
+      <a href="https://doi.org/10.14456/ea.2025.58">Read the article</a> &middot; <a href="{{ site.baseurl }}/publications/#masters">Master's thesis</a>
     </article>
     <article>
       <small>Manuscript in review</small>
@@ -53,7 +55,6 @@ redirect_from:
 <section>
   <h2>Profiles</h2>
   <div class="links">
-    <a href="{{ site.author.googlescholar }}">Google Scholar</a>
     <a href="{{ site.author.orcid }}">ORCID</a>
     <a href="{{ site.author.researchgate }}">ResearchGate</a>
     <a href="https://www.webofscience.com/wos/author/record/LDE-9086-2024">Web of Science</a>

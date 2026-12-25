@@ -1,62 +1,16 @@
 ---
-layout: archive
+layout: profile
 title: "Projects"
 permalink: /projects/
-author_profile: true
+heading: Projects
 ---
-
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-
-<style>
-.project-card {
-  border: 1px solid #e0e0e0;
-  border-left: 5px solid #8B0000;
-  border-radius: 6px;
-  padding: 20px 24px;
-  margin-bottom: 24px;
-  background: #fff;
-}
-.project-card h2 {
-  margin-top: 0;
-  font-size: 1.08em;
-  color: #222;
-}
-.project-meta {
-  font-size: 0.88em;
-  color: #666;
-  margin-bottom: 12px;
-}
-.project-badge {
-  display: inline-block;
-  background: #8B0000;
-  color: white;
-  font-size: 0.78em;
-  padding: 2px 10px;
-  border-radius: 12px;
-  margin-right: 6px;
-  font-weight: 600;
-}
-.project-badge.thesis { background: #555; }
-.project-badge.industry { background: #2c5282; }
-.project-content ul { margin: 0; padding-left: 18px; font-size: 0.92em; color: #333; line-height: 1.6; }
-.project-content li { margin-bottom: 6px; }
-.skill-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-.skill-tag {
-  font-size: 0.78em;
-  color: #333;
-  background: #f0ece8;
-  border: 1px solid #ddd8d4;
-  border-radius: 4px;
-  padding: 2px 9px;
-}
-</style>
 
 ## Research &amp; Field Projects
 
 <div class="project-card">
-  <h2>Assessment of Indoor Air Quality of Indoor Air Pollutants in High-Rise Hotels, Bangkok, Thailand</h2>
+  <h3>Assessment of Indoor Air Quality of Indoor Air Pollutants in High-Rise Hotels, Bangkok, Thailand</h3>
   <p class="project-meta">
-    <span class="project-badge">Research Project</span> Bangkok, Thailand &nbsp;|&nbsp; 30/06/2025 – 08/05/2026
+    <span class="project-badge">Research project &middot;</span> Bangkok, Thailand &nbsp;|&nbsp; 30 Jun 2025 – 8 May 2026
   </p>
   <div class="project-content">
     <ul>
@@ -80,7 +34,7 @@ author_profile: true
 ## Academic Theses
 
 <div class="project-card">
-  <h2>Rapid Prediction of Indoor Air Quality Index Using Artificial Neural Network (ANN) in Educational Spaces: A Case Study of University in Thailand</h2>
+  <h3>Rapid Prediction of Indoor Air Quality Index Using Artificial Neural Network (ANN) in Educational Spaces: A Case Study of University in Thailand</h3>
   <p class="project-meta">
     <a href="{{ site.baseurl }}/publications/#masters">Thesis figures</a> &middot; <a href="{{ site.baseurl }}/publications/#classrooms">Journal article</a><br>
     <span class="project-badge thesis">M.Sc. Thesis</span> Thammasat University, Thailand &nbsp;|&nbsp; 2023 – 2025
@@ -103,7 +57,7 @@ author_profile: true
 </div>
 
 <div class="project-card">
-  <h2>Production of 50 Ton/Day Phthalic Anhydride From Ortho Xylene</h2>
+  <h3>Production of 50 Ton/Day Phthalic Anhydride From Ortho Xylene</h3>
   <p class="project-meta">
     <span class="project-badge thesis">B.Sc. Thesis</span> University of Engineering and Technology, Lahore, Pakistan &nbsp;|&nbsp; 2021
   </p>
@@ -122,7 +76,7 @@ author_profile: true
 ## Industrial Environmental Engineering Project
 
 <div class="project-card">
-  <h2>Environmental Compliance &amp; Risk Assessment — Production of Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>)</h2>
+  <h3>Environmental Compliance &amp; Risk Assessment — Production of Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>)</h3>
   <p class="project-meta">
     <span class="project-badge industry">Industrial Project</span> Etimaad Engineering Ltd (Client: Engro Polymer &amp; Chemical Limited) &nbsp;|&nbsp; Karachi, Pakistan &nbsp;|&nbsp; Jan 2021 – Sep 2022
   </p>

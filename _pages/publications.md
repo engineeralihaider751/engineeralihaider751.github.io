@@ -5,7 +5,7 @@ permalink: /publications/
 ---
 
 <div class="research">
-<h1>Research</h1>
+<h1>Theses and publications</h1>
 <nav aria-label="Research sections"><a href="#theses">Theses</a><a href="#publications">Publications</a></nav>
 <section id="theses">
   <h2>Theses</h2>
@@ -21,13 +21,13 @@ permalink: /publications/
       <li>Trained and validated the model in WEKA. Mean absolute percentage error (MAPE) ranged from 0.21% to 0.64%.</li>
       <li>Used Pearson correlation analysis to identify significant correlations between outdoor concentrations of PM<sub>2.5</sub>, CO and NO<sub>x</sub> and the IAQI.</li>
     </ul>
-      <h4>Fieldwork and methods</h4>
-      <div class="study-figures">
+
+      <details><summary>Fieldwork and methods (4 figures)</summary><div class="study-figures">
   <figure><a href="{{ site.baseurl }}/images/iaqi/instruments.png"><img src="{{ site.baseurl }}/images/iaqi/instruments.png" alt="Indoor monitoring instruments on laboratory carts, including a GrayWolf particle counter." loading="lazy"></a><figcaption>Instruments used for indoor air monitoring.</figcaption></figure>
   <figure><a href="{{ site.baseurl }}/images/iaqi/monitor.png"><img src="{{ site.baseurl }}/images/iaqi/monitor.png" alt="Diagram locating the outdoor monitor on the fifth floor of the Piyachart 1 building." loading="lazy"></a><figcaption>Outdoor monitoring location at Piyachart 1.</figcaption></figure>
   <figure><a href="{{ site.baseurl }}/images/iaqi/rooms.png"><img src="{{ site.baseurl }}/images/iaqi/rooms.png" alt="Four cutaway views showing desks, equipment and ventilation in the study rooms." loading="lazy"></a><figcaption>Layouts of the four university rooms.</figcaption></figure>
   <figure><a href="{{ site.baseurl }}/images/iaqi/workflow.png"><img src="{{ site.baseurl }}/images/iaqi/workflow.png" alt="Data collection, statistical analysis, index calculation, WEKA training and model evaluation." loading="lazy"></a><figcaption>From air measurements to an IAQI prediction.</figcaption></figure>
-</div>
+</div></details>
     </article>
     <article>
       <small>Bachelor's thesis &middot; 2021</small>
@@ -47,10 +47,10 @@ permalink: /publications/
       <a href="https://doi.org/10.14456/ea.2025.58">DOI 10.14456/ea.2025.58</a><br>
       Print ISSN 1906-1714 &middot; Online ISSN 2586-8861</p>
       <p>Based on my <a href="#masters">master's thesis at Thammasat University</a>, this paper examines how well outdoor measurements predict indoor air quality in four classrooms.</p>
-      <div class="study-figures">
+      <details><summary>Results and neural networks (2 figures)</summary><div class="study-figures">
   <figure><a href="{{ site.baseurl }}/images/iaqi/pollutants.png"><img src="{{ site.baseurl }}/images/iaqi/pollutants.png" alt="Box plots comparing indoor and outdoor PM1, PM2.5, PM10, carbon monoxide, ozone and nitrogen oxides." loading="lazy"></a><figcaption>Indoor and outdoor concentrations of six pollutants.</figcaption></figure>
   <figure><a href="{{ site.baseurl }}/images/iaqi/networks.png"><img src="{{ site.baseurl }}/images/iaqi/networks.png" alt="Four neural networks with different environmental inputs and hidden layers, each predicting IAQI." loading="lazy"></a><figcaption>Four neural network architectures evaluated for IAQI prediction.</figcaption></figure>
-</div>
+</div></details>
     </article>
     <article id="hotels">
       <small>Manuscript in review &middot; 2026</small>

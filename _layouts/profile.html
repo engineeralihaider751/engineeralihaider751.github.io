@@ -7,14 +7,17 @@
 </head>
 <body class="profile">
   <header>
-    <a class="monogram" href="{{ site.baseurl }}/" aria-label="Home">MAH</a>
+    <a class="monogram" href="{{ site.baseurl }}/" aria-label="{{ site.title }} home">{{ site.title }}</a>
     <nav aria-label="Main">
       {% for link in site.data.navigation.main %}
       <a href="{{ site.baseurl }}{{ link.url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
       {% endfor %}
     </nav>
   </header>
-  <main>{{ content }}</main>
+  <main>
+    {% if page.heading %}<h1>{{ page.heading }}</h1>{% endif %}
+    {{ content }}
+  </main>
   <footer><a href="{{ site.baseurl }}/contact/">Contact</a>
     <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
   </footer>
