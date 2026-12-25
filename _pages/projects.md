@@ -82,14 +82,15 @@ author_profile: true
 <div class="project-card">
   <h2>Rapid Prediction of Indoor Air Quality Index Using Artificial Neural Network (ANN) in Educational Spaces: A Case Study of University in Thailand</h2>
   <p class="project-meta">
+    <a href="{{ site.baseurl }}/publications/#masters">Thesis figures</a> &middot; <a href="{{ site.baseurl }}/publications/#classrooms">Journal article</a><br>
     <span class="project-badge thesis">M.Sc. Thesis</span> Thammasat University, Thailand &nbsp;|&nbsp; 2023 – 2025
   </p>
   <div class="project-content">
     <ul>
-      <li>Developed and tested a deep multilayer perceptron artificial neural network (MLP-ANN) model to predict the Indoor Air Quality Index (IAQI) from outdoor air pollutant data.</li>
-      <li>Collected 960 high-quality field data points across four university classrooms using calibrated instruments (Aeroqual AQM 64, GASMET GT5000).</li>
-      <li>Trained and evaluated ANN models on the WEKA platform, achieving high predictive accuracy and demonstrating cost-effective real-time IAQI assessment in educational settings.</li>
-      <li>Performed Pearson correlation analysis identifying significant relationships between outdoor pollutants (PM<sub>2.5</sub>, CO, NO<sub>x</sub>) and IAQI.</li>
+      <li>Built a deep multilayer perceptron neural network (MLP-ANN) to predict the indoor air quality index (IAQI) from outdoor pollutant measurements.</li>
+      <li>Collected 960 data points in four university classrooms using calibrated Aeroqual AQM 64 and GASMET GT5000 instruments.</li>
+      <li>Trained and validated the model in WEKA. Mean absolute percentage error (MAPE) ranged from 0.21% to 0.64%.</li>
+      <li>Used Pearson correlation analysis to identify significant correlations between outdoor concentrations of PM<sub>2.5</sub>, CO and NO<sub>x</sub> and the IAQI.</li>
     </ul>
     <div class="skill-tags">
       <span class="skill-tag">MLP-ANN</span>
