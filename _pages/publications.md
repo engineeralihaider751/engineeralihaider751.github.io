@@ -59,10 +59,23 @@ permalink: /publications/
       </div>
     </article>
     <article id="hotels">
-      <small>Manuscript in review &middot; 2026</small>
-      <h3>Probabilistic Assessment of Indoor PM2.5, PM<sub>10</sub>, and Formaldehyde Exposure and Air Quality Index Classification in Thai Hotels Using Monte Carlo Simulation</h3>
+      <small>Accepted 17 October 2026</small>
+      <h3>Probabilistic Assessment of Indoor PM<sub>2.5</sub>, PM<sub>10</sub>, and Formaldehyde Exposure and Air Quality Index Classification in Thai Hotels Using Monte Carlo Simulation</h3>
       <p>Arroon Ketsakorn (Corresponding Author), <span class="pub-me">Muhammad Ali Haider</span>, Rujipun Phangchandha, Ratchapong Chaiyadej, Jirataya Roemmontri</p>
       <p><em>Scientific Reports</em> &middot; Springer Nature</p>
+      <p>We assessed indoor air pollution in five-star hotels in Bangkok, Thailand.</p>
+      <ul>
+        <li><strong>Methods.</strong> We measured PM<sub>2.5</sub>, PM<sub>10</sub> and formaldehyde at 190 locations and used Monte Carlo simulation to estimate exposure.</li>
+        <li><strong>Findings.</strong> 84.7% of PM<sub>2.5</sub> measurements and 51% of PM<sub>10</sub> measurements exceeded WHO guideline values.</li>
+        <li><strong>Health risks.</strong> Formaldehyde was the main indoor air quality concern, although the estimated cancer risk was low.</li>
+        <li><strong>Recommendations.</strong> Improve ventilation, control pollution sources and monitor indoor air quality regularly.</li>
+      </ul>
+      <figure class="hotel-study">
+        <a class="hotel-photo" href="{{ site.baseurl }}/images/iaqi/hotels.png"><img src="{{ site.baseurl }}/images/iaqi/hotels.png" alt="Field measurements in Bangkok and the portable particle counter used in the study"></a>
+        <figcaption>Air quality monitoring and equipment at the study sites.</figcaption>
+        <a class="hotel-chart" href="{{ site.baseurl }}/images/iaqi/hotels.png"><img src="{{ site.baseurl }}/images/iaqi/hotels.png" alt="Relative influence of concentration, exposure time, exposure frequency and reference parameters in the two models"></a>
+        <figcaption>Concentration had the greatest relative influence in both models, at 66.9% and 73.9%. <a href="{{ site.baseurl }}/images/iaqi/hotels.png">View full study figure</a></figcaption>
+      </figure>
     </article>
   </div>
 </section>

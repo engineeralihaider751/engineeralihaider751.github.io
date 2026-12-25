@@ -101,3 +101,13 @@ body.profile {
   .study-figures { grid-template-columns: 1fr; }
   .study-figures img { aspect-ratio: auto; }
 }
+
+/* Display the photo and chart regions of the original 2845 x 1211 study figure. */
+.hotel-study { margin: 24px 0; }
+.hotel-study figcaption { font-size: 16px; color: var(--muted); margin: 8px 0 24px; text-align: center; }
+.hotel-photo, .hotel-chart { display: block; overflow: hidden; margin: auto; }
+.hotel-photo { aspect-ratio: 888 / 734; max-width: 440px; }
+.hotel-chart { aspect-ratio: 1518 / 694; }
+.profile .hotel-study img { max-width: none; cursor: zoom-in; }
+.profile .hotel-photo img { width: 320.383%; transform: translate(-14.903%, -39.389%); }
+.profile .hotel-chart img { width: 187.4177%; transform: translate(-46.643%, -1.569%); }

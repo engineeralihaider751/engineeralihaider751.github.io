@@ -45,7 +45,7 @@ redirect_from:
     <article>
       <h3><a href="{{ site.baseurl }}/publications/#hotels">Indoor pollutant exposure in Thai hotels</a></h3>
       Monte Carlo simulation of particulate matter and formaldehyde exposure.<br>
-      <small>Manuscript in review &middot; Scientific Reports</small>
+      <small>Scientific Reports &middot; Accepted 17 October 2026</small>
     </article>
     <a href="{{ site.baseurl }}/publications/">All publications and thesis figures</a>
   </div>
