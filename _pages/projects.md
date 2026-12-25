@@ -13,6 +13,10 @@ heading: Projects
     <p>I'm building a Windows application to help researchers identify where indoor pollutants accumulate and test how changes to ventilation could reduce exposure.</p>
     <p>The goal is to bring building models, weather data and sensor readings into one workspace. Researchers will be able to compare simulated airflow and pollutant levels across rooms, then check the predictions against measurements taken at the same places and times.</p>
     <p class="project-meta"><strong>In development</strong> &middot; Six months of solo development &middot; No external funding</p>
+    <figure class="ant-example">
+      <a href="{{ site.baseurl }}/images/iaqi/aeris-rooms.png"><img src="{{ site.baseurl }}/images/iaqi/aeris-rooms.png" width="1672" height="941" alt="Cutaway of two offices with illustrative airflow paths from ceiling vents and particles moving between rooms." loading="lazy"></a>
+      <figcaption>Concept illustration of how AERIS Studio could show airflow and pollutant movement between rooms.</figcaption>
+    </figure>
     <table class="aeris-plan">
       <caption>Development plan</caption>
       <tbody>
@@ -22,6 +26,10 @@ heading: Projects
         <tr><th scope="row">Validation goal</th><td>Visualize airflow and pollutant concentrations in 3D, then compare predictions with measurements at matching locations and times.</td></tr>
       </tbody>
     </table>
+    <figure class="ant-example">
+      <a href="{{ site.baseurl }}/images/iaqi/aeris-workflow.png"><img src="{{ site.baseurl }}/images/iaqi/aeris-workflow.png" width="2100" height="1220" alt="Planned workflow from 3D models, weather and sensor logs through CONTAM and OpenFOAM to visualization and sensor validation." loading="lazy"></a>
+      <figcaption>Planned workflow for comparing simulated carbon dioxide and particle concentrations with sensor measurements.</figcaption>
+    </figure>
   </div>
 </section>
 
