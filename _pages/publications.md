@@ -5,38 +5,8 @@ permalink: /publications/
 ---
 
 <div class="research">
-<h1>Theses and publications</h1>
-<nav aria-label="Research sections"><a href="#theses">Theses</a><a href="#publications">Publications</a></nav>
-<section id="theses">
-  <h2>Theses</h2>
-  <div>
-    <article id="masters">
-      <small>Master's thesis &middot; 2025</small>
-      <h3>Rapid prediction of indoor air quality index using artificial neural network (ANN) in educational spaces: a case study of university in Thailand.</h3>
-      <p>M.Sc. in Occupational and Environmental Health<br>Thammasat University, Thailand</p>
-      <p>This study formed the basis of my <a href="#classrooms">EnvironmentAsia article</a>.</p>
-      <ul class="pub-highlights">
-      <li>Built a deep multilayer perceptron neural network (MLP-ANN) to predict the indoor air quality index (IAQI) from outdoor pollutant measurements.</li>
-      <li>Collected 960 data points in four university classrooms using calibrated Aeroqual AQM 64 and GASMET GT5000 instruments.</li>
-      <li>Trained and validated the model in WEKA. Mean absolute percentage error (MAPE) ranged from 0.21% to 0.64%.</li>
-      <li>Used Pearson correlation analysis to identify significant correlations between outdoor concentrations of PM<sub>2.5</sub>, CO and NO<sub>x</sub> and the IAQI.</li>
-    </ul>
-
-      <h4>Fieldwork and methods</h4>
-      <div class="study-figures">
-        <figure><a href="{{ site.baseurl }}/images/iaqi/instruments.png"><img src="{{ site.baseurl }}/images/iaqi/instruments.png" alt="Indoor monitoring instruments on laboratory carts, including a GrayWolf particle counter." loading="lazy"></a><figcaption>Instruments used for indoor air monitoring.</figcaption></figure>
-        <figure><a href="{{ site.baseurl }}/images/iaqi/monitor.png"><img src="{{ site.baseurl }}/images/iaqi/monitor.png" alt="Diagram locating the outdoor monitor on the fifth floor of the Piyachart 1 building." loading="lazy"></a><figcaption>Outdoor monitoring location at Piyachart 1.</figcaption></figure>
-        <figure><a href="{{ site.baseurl }}/images/iaqi/rooms.png"><img src="{{ site.baseurl }}/images/iaqi/rooms.png" alt="Four cutaway views showing desks, equipment and ventilation in the study rooms." loading="lazy"></a><figcaption>Layouts of the four university rooms.</figcaption></figure>
-        <figure><a href="{{ site.baseurl }}/images/iaqi/workflow.png"><img src="{{ site.baseurl }}/images/iaqi/workflow.png" alt="Data collection, statistical analysis, index calculation, WEKA training and model evaluation." loading="lazy"></a><figcaption>From air measurements to an IAQI prediction.</figcaption></figure>
-      </div>
-    </article>
-    <article>
-      <small>Bachelor's thesis &middot; 2021</small>
-      <h3>Production of 50 Ton/Day Phthalic Anhydride From Ortho Xylene.</h3>
-      <p>B.Sc. in Chemical Engineering<br>University of Engineering and Technology, Lahore, Pakistan</p>
-    </article>
-  </div>
-</section>
+<h1>Publications and theses</h1>
+<nav aria-label="Research sections"><a href="#publications">Publications</a><a href="#theses">Theses</a></nav>
 <section id="publications">
   <h2>Publications</h2>
   <div>
@@ -90,6 +60,36 @@ permalink: /publications/
         <figure><a href="{{ site.baseurl }}/images/iaqi/pollutants.png"><img src="{{ site.baseurl }}/images/iaqi/pollutants.png" alt="Box plots comparing indoor and outdoor PM1, PM2.5, PM10, carbon monoxide, ozone and nitrogen oxides." loading="lazy"></a><figcaption>Indoor and outdoor concentrations of six pollutants.</figcaption></figure>
         <figure><a href="{{ site.baseurl }}/images/iaqi/networks.png"><img src="{{ site.baseurl }}/images/iaqi/networks.png" alt="Four neural networks with different environmental inputs and hidden layers, each predicting IAQI." loading="lazy"></a><figcaption>Four neural network architectures evaluated for IAQI prediction.</figcaption></figure>
       </div>
+    </article>
+  </div>
+</section>
+<section id="theses">
+  <h2>Theses</h2>
+  <div>
+    <article id="masters">
+      <small>Master's thesis &middot; 2025</small>
+      <h3>Rapid prediction of indoor air quality index using artificial neural network (ANN) in educational spaces: a case study of university in Thailand.</h3>
+      <p>M.Sc. in Occupational and Environmental Health<br>Thammasat University, Thailand</p>
+      <p>This study formed the basis of my <a href="#classrooms">EnvironmentAsia article</a>.</p>
+      <ul class="pub-highlights">
+      <li>Built a deep multilayer perceptron neural network (MLP-ANN) to predict the indoor air quality index (IAQI) from outdoor pollutant measurements.</li>
+      <li>Collected 960 data points in four university classrooms using calibrated Aeroqual AQM 64 and GASMET GT5000 instruments.</li>
+      <li>Trained and validated the model in WEKA. Mean absolute percentage error (MAPE) ranged from 0.21% to 0.64%.</li>
+      <li>Used Pearson correlation analysis to identify significant correlations between outdoor concentrations of PM<sub>2.5</sub>, CO and NO<sub>x</sub> and the IAQI.</li>
+    </ul>
+
+      <h4>Fieldwork and methods</h4>
+      <div class="study-figures">
+        <figure><a href="{{ site.baseurl }}/images/iaqi/instruments.png"><img src="{{ site.baseurl }}/images/iaqi/instruments.png" alt="Indoor monitoring instruments on laboratory carts, including a GrayWolf particle counter." loading="lazy"></a><figcaption>Instruments used for indoor air monitoring.</figcaption></figure>
+        <figure><a href="{{ site.baseurl }}/images/iaqi/monitor.png"><img src="{{ site.baseurl }}/images/iaqi/monitor.png" alt="Diagram locating the outdoor monitor on the fifth floor of the Piyachart 1 building." loading="lazy"></a><figcaption>Outdoor monitoring location at Piyachart 1.</figcaption></figure>
+        <figure><a href="{{ site.baseurl }}/images/iaqi/rooms.png"><img src="{{ site.baseurl }}/images/iaqi/rooms.png" alt="Four cutaway views showing desks, equipment and ventilation in the study rooms." loading="lazy"></a><figcaption>Layouts of the four university rooms.</figcaption></figure>
+        <figure><a href="{{ site.baseurl }}/images/iaqi/workflow.png"><img src="{{ site.baseurl }}/images/iaqi/workflow.png" alt="Data collection, statistical analysis, index calculation, WEKA training and model evaluation." loading="lazy"></a><figcaption>From air measurements to an IAQI prediction.</figcaption></figure>
+      </div>
+    </article>
+    <article>
+      <small>Bachelor's thesis &middot; 2021</small>
+      <h3>Production of 50 Ton/Day Phthalic Anhydride From Ortho Xylene.</h3>
+      <p>B.Sc. in Chemical Engineering<br>University of Engineering and Technology, Lahore, Pakistan</p>
     </article>
   </div>
 </section>
