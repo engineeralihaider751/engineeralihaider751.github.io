@@ -215,3 +215,16 @@ body.profile {
   .event-photo { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:16px; }
   .event-photo a { width:32%; flex-shrink:0; margin:0; }
 }
+
+.profile .education-list h2 { margin-top:36px; font-size:25px; }
+.profile .education-list section { margin-top:16px; padding-top:22px; align-items:center; }
+.profile .education-list p:last-child { margin-bottom:0; }
+.profile .org-logo { width:100%; max-width:185px; max-height:95px; object-fit:contain; object-position:left center; }
+.profile .org-logo.nebosh { max-height:110px; }
+.host-logos { display:flex; align-items:center; flex-wrap:wrap; gap:18px; margin-bottom:16px; }
+.profile .host-logos .org-logo { max-height:66px; }
+.profile .host-logos .ieat { width:54px; }
+.profile .event-gallery .slider img.org-logo { height:32px; width:auto; margin:0 auto 5px; }
+@media(max-width:760px) {
+  .profile .education-list .org-logo { margin-bottom:16px; }
+}

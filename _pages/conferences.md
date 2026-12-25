@@ -9,6 +9,7 @@ heading: Conferences and presentations
 <section id="pcd">
   <div class="event-photo"><h2><span>9&ndash;11 April 2024</span>Air pollution control</h2><a href="{{ site.baseurl }}/images/conferences/pcd.png"><img src="{{ site.baseurl }}/images/conferences/pcd.png" alt="At the Pollution Control Department entrance" width="435" height="495"></a></div>
   <div>
+    <div class="host-logos"><img class="org-logo pcd" src="{{ site.baseurl }}/images/organizations/pcd.png" alt="Pollution Control Department"></div>
     <h3>Pollution Control Department (PCD)</h3>
     <p class="conf-meta">Ministry of Natural Resources and Environment, Thailand</p>
     <ul>
@@ -20,6 +21,7 @@ heading: Conferences and presentations
 <section id="map-ta-phut">
   <h2><span>18&ndash;20 December 2024</span>Industrial safety</h2>
   <div>
+    <div class="host-logos"><img class="org-logo ieat" src="{{ site.baseurl }}/images/organizations/ieat.png" alt="Industrial Estate Authority of Thailand"><img class="org-logo npc" src="{{ site.baseurl }}/images/organizations/npc.svg" alt="NPC Safety and Environmental Service"></div>
     <h3>Map Ta Phut Industrial Estate</h3>
     <p class="conf-meta">Rayong, Thailand</p>
     <ul>
@@ -31,6 +33,7 @@ heading: Conferences and presentations
 <section id="clean-air">
   <div class="event-photo"><h2><span>2023 and 2024</span>UN conference</h2><a href="{{ site.baseurl }}/images/conferences/panel.png"><img src="{{ site.baseurl }}/images/conferences/panel.png" alt="Panel discussing regional air quality maps and particulate forecasts" width="530" height="680"></a></div>
   <div>
+    <div class="host-logos"><img class="org-logo escap" src="{{ site.baseurl }}/images/organizations/escap.png" alt="UN ESCAP"></div>
     <h3>International Day of Clean Air for Blue Skies</h3>
     <p class="conf-meta">Bangkok, Thailand</p>
     <ul>
@@ -47,7 +50,7 @@ heading: Conferences and presentations
     <ul tabindex="0" aria-labelledby="photos">
       <li><a href="{{ site.baseurl }}/images/conferences/lab.png"><img src="{{ site.baseurl }}/images/conferences/lab.png" alt="Group standing behind laboratory instruments" width="583" height="474">Laboratory visit</a></li>
       <li><a href="{{ site.baseurl }}/images/conferences/delegate.png"><img src="{{ site.baseurl }}/images/conferences/delegate.png" alt="Muhammad Ali Haider wearing a conference badge" width="386" height="531">Conference attendance</a></li>
-      <li><a href="{{ site.baseurl }}/images/conferences/thaioil.png"><img src="{{ site.baseurl }}/images/conferences/thaioil.png" alt="Welcome presentation for Thammasat University students at ThaiOil Refinery" width="788" height="477">ThaiOil Refinery visit, 9 July 2024</a></li>
+      <li><a href="{{ site.baseurl }}/images/conferences/thaioil.png"><img src="{{ site.baseurl }}/images/conferences/thaioil.png" alt="Welcome presentation for Thammasat University students at ThaiOil Refinery" width="788" height="477"><img class="org-logo thaioil" src="{{ site.baseurl }}/images/organizations/thaioil.png" alt="">ThaiOil Refinery visit, 9 July 2024</a></li>
     </ul>
     <button type="button" aria-label="Next photos" data-step="1" hidden>&rsaquo;</button>
   </div>
