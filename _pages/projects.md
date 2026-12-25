@@ -28,73 +28,10 @@ heading: Projects
   <p>Method and illustration reference &mdash; <a href="https://www.jialeishen.com/projects/1_project/">Jialei Shen, <em>CONTAM in ANT</em></a>.</p>
 </div>
 
-<div class="project-card">
-  <h3>Assessment of Indoor Air Quality of Indoor Air Pollutants in High-Rise Hotels, Bangkok, Thailand</h3>
-  <p class="project-meta">
-    <span class="project-badge">Research project &middot;</span> Bangkok, Thailand &nbsp;|&nbsp; 30 Jun 2025 – 8 May 2026
-  </p>
-  <div class="project-content">
-    <ul>
-      <li>Conducted real-time indoor air quality (IAQ) monitoring of TVOCs, CO<sub>2</sub>, PM<sub>2.5</sub>, temperature, and humidity in high-rise hotel environments.</li>
-      <li>Collected high-quality environmental data using calibrated instruments across kitchens, fitness centers, lobbies, and guest rooms.</li>
-      <li>Applied Monte Carlo simulation to assess pollutant variability and exposure uncertainty; validated models using MAPE.</li>
-      <li>Identified TVOC exceedances and developed ventilation improvement recommendations aligned with IAQ standards.</li>
-      <li>Contributed findings to hotel air management policies to reduce health risks and improve indoor environmental comfort.</li>
-    </ul>
-    <div class="skill-tags">
-      <span class="skill-tag">IAQ monitoring</span>
-      <span class="skill-tag">Calibrated instruments</span>
-      <span class="skill-tag">Monte Carlo simulation</span>
-      <span class="skill-tag">SPSS analysis</span>
-      <span class="skill-tag">MAPE validation</span>
-      <span class="skill-tag">Health risk assessment</span>
-    </div>
-  </div>
-</div>
-  </div>
-</section>
-
-<section>
-  <h2>Academic Theses</h2>
-  <div>
-<div class="project-card">
-  <h3>Rapid Prediction of Indoor Air Quality Index Using Artificial Neural Network (ANN) in Educational Spaces: A Case Study of University in Thailand</h3>
-  <p class="project-meta">
-    <a href="{{ site.baseurl }}/publications/#masters">Thesis figures</a> &middot; <a href="{{ site.baseurl }}/publications/#classrooms">Journal article</a><br>
-    <span class="project-badge thesis">M.Sc. Thesis</span> Thammasat University, Thailand &nbsp;|&nbsp; 2023 – 2025
-  </p>
-  <div class="project-content">
-    <ul>
-      <li>Built a deep multilayer perceptron neural network (MLP-ANN) to predict the indoor air quality index (IAQI) from outdoor pollutant measurements.</li>
-      <li>Collected 960 data points in four university classrooms using calibrated Aeroqual AQM 64 and GASMET GT5000 instruments.</li>
-      <li>Trained and validated the model in WEKA. Mean absolute percentage error (MAPE) ranged from 0.21% to 0.64%.</li>
-      <li>Used Pearson correlation analysis to identify significant correlations between outdoor concentrations of PM<sub>2.5</sub>, CO and NO<sub>x</sub> and the IAQI.</li>
-    </ul>
-    <div class="skill-tags">
-      <span class="skill-tag">MLP-ANN</span>
-      <span class="skill-tag">WEKA</span>
-      <span class="skill-tag">Aeroqual AQM 64</span>
-      <span class="skill-tag">GASMET GT5000</span>
-      <span class="skill-tag">Pearson correlation</span>
-    </div>
-  </div>
-</div>
-
-<div class="project-card">
-  <h3>Production of 50 Ton/Day Phthalic Anhydride From Ortho Xylene</h3>
-  <p class="project-meta">
-    <span class="project-badge thesis">B.Sc. Thesis</span> University of Engineering and Technology, Lahore, Pakistan &nbsp;|&nbsp; 2021
-  </p>
-  <div class="project-content">
-    <ul>
-      <li>Completed chemical process engineering thesis designing a 50 ton/day production process for phthalic anhydride from ortho-xylene, applying process calculations, material balancing, and PFD/P&amp;ID analysis.</li>
-    </ul>
-    <div class="skill-tags">
-      <span class="skill-tag">Chemical process design</span>
-      <span class="skill-tag">Material balancing</span>
-      <span class="skill-tag">PFD &amp; P&amp;ID</span>
-    </div>
-  </div>
+<div class="project-card" id="hotel-air-quality">
+  <h3>Indoor Air Quality in High-Rise Hotels in Bangkok</h3>
+  <p>We measured airborne particles and formaldehyde in five-star hotels to assess potential exposure among guests and staff.</p>
+  <a href="{{ site.baseurl }}/publications/#hotels">View the study accepted by <em>Scientific Reports</em></a>
 </div>
   </div>
 </section>
