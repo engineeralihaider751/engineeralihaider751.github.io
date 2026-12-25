@@ -254,3 +254,7 @@ body.profile {
 #library details { margin-top:6px; }
 #library summary { cursor:pointer; }
 #library iframe { display:block; width:100%; height:72vh; border:1px solid var(--rule); margin-top:12px; }
+#library article { display:flow-root; }
+.profile #library article img { float:left; width:clamp(76px,21%,124px); height:auto; margin:0 18px 8px 0; box-shadow:0 2px 6px #0002; }
+#library iframe { clear:both; }
+@media(max-width:480px) { .profile #library article img { margin-right:12px; } }
