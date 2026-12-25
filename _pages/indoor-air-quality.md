@@ -12,6 +12,7 @@ permalink: /indoor-air-quality/
   <h2>Indoor air quality and health</h2>
   <p>Inside homes, classrooms and workplaces, cooking smoke, dampness and mould, cleaning products and building materials can affect the air people breathe. Poor ventilation can allow pollutants to build up.</p>
   <p>Possible symptoms include irritated eyes, nose or throat, headaches and fatigue. These symptoms can have many causes. <a href="https://www.epa.gov/indoor-air-quality-iaq/introduction-indoor-air-quality">Read the EPA guide to indoor air quality</a>.</p>
+  <p><a href="{{ site.baseurl }}/blogs/#parents">A parent&rsquo;s guide to cleaner indoor air at home &rarr;</a></p>
   <h3>Indoor smoke from household solid fuels</h3>
   <p>The graph compares estimated deaths per 100,000 people attributed to household air pollution from burning solid fuels. It covers all ages and only this source of indoor pollution. It does not measure outdoor air quality or individual buildings.</p>
   <nav aria-label="Health chart views">
