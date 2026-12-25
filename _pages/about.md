@@ -33,24 +33,30 @@ redirect_from:
 <section>
   <h2>Research interests</h2>
   <div>
+    <p>For my PhD, I want to study how buildings affect the air people breathe and how to reduce exposure without increasing energy use. Three questions guide my interests.</p>
     <ul class="interests">
-      <li>How ventilation and outdoor particles affect indoor air quality</li>
-      <li>Using sensors and machine learning to predict indoor pollution</li>
-      <li>Estimating exposure to particulate matter and formaldehyde using Monte Carlo simulation</li>
+      <li>How do outdoor pollution, building materials and everyday activities shape indoor air chemistry?</li>
+      <li>How does exposure vary as people move between homes, schools and workplaces, and how well can sensors and models capture those differences?</li>
+      <li>When do ventilation, filtration and source control work best across different climates and building types?</li>
     </ul>
     <a href="{{ site.baseurl }}/publications/">View publications and theses &rarr;</a>
   </div>
 </section>
 
 <section class="tool-row">
-  <h2 id="equipment">Equipment</h2>
+  <h2 id="equipment">Equipment I&rsquo;ve used</h2>
   <div class="slider">
     <button type="button" aria-label="Previous equipment" data-step="-1" hidden>&lsaquo;</button>
     <ul tabindex="0" aria-labelledby="equipment">
-      <li><a href="{{ site.baseurl }}/images/iaqi/monitor.png"><span class="instrument aqm"><img src="{{ site.baseurl }}/images/iaqi/monitor.png" alt=""></span>Aeroqual air monitor</a></li>
-      <li><a href="{{ site.baseurl }}/images/equipment/gasmet.jpg"><span class="instrument gas"><img src="{{ site.baseurl }}/images/equipment/gasmet.jpg" alt=""></span>Gasmet GT5000</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/graywolf.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/graywolf.png" alt=""></span>GrayWolf particle monitor</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/gasmet-gt5000.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/gasmet-gt5000.png" alt=""></span>Gasmet GT5000</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/aeroqual.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/aeroqual.png" alt=""></span>Aeroqual air monitor</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/tsi-7575.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/tsi-7575.png" alt=""></span>TSI 7575-X</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/tsi-980.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/tsi-980.png" alt=""></span>TSI 980 probe</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/tsi-985.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/tsi-985.png" alt=""></span>TSI 985 probe</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/tsi-962.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/tsi-962.png" alt=""></span>TSI 962 probe</a></li>
+      <li><a href="{{ site.baseurl }}/images/equipment/leica.png"><span class="instrument product"><img src="{{ site.baseurl }}/images/equipment/leica.png" alt=""></span>Leica DISTO D2</a></li>
       <li><a href="{{ site.baseurl }}/images/iaqi/hotel/instruments.png"><span class="instrument aero"><img src="{{ site.baseurl }}/images/iaqi/hotel/instruments.png" alt=""></span>AeroCet 531S</a></li>
-      <li><a href="{{ site.baseurl }}/images/iaqi/instruments.png"><span class="instrument wolf"><img src="{{ site.baseurl }}/images/iaqi/instruments.png" alt=""></span>GrayWolf particle monitor</a></li>
     </ul>
     <button type="button" aria-label="Next equipment" data-step="1" hidden>&rsaquo;</button>
   </div>
@@ -68,41 +74,33 @@ redirect_from:
 </section>
 
 <section class="tool-row">
-  <h2 id="software">Software</h2>
+  <h2 id="software">Software skills</h2>
   <div class="slider">
     <button type="button" aria-label="Previous software" data-step="-1" hidden>&lsaquo;</button>
     <ul tabindex="0" aria-labelledby="software">
-      <li tabindex="0" aria-label="Python"><img src="{{ site.baseurl }}/images/software/python.svg" alt="Python"></li>
-      <li tabindex="0" aria-label="R"><img src="{{ site.baseurl }}/images/software/r.svg" alt="R"></li>
-      <li tabindex="0" aria-label="MATLAB"><img src="{{ site.baseurl }}/images/software/matlab.svg" alt="MATLAB"></li>
-      <li tabindex="0" aria-label="SPSS"><img src="{{ site.baseurl }}/images/software/spss.svg" alt="SPSS"></li>
-      <li tabindex="0" aria-label="WEKA"><img src="{{ site.baseurl }}/images/software/weka-symbol.svg" alt="WEKA"></li>
-      <li tabindex="0" aria-label="scikit-learn"><img src="{{ site.baseurl }}/images/software/scikitlearn.svg" alt="scikit-learn"></li>
-      <li tabindex="0" aria-label="TensorFlow"><img src="{{ site.baseurl }}/images/software/tensorflow.svg" alt="TensorFlow"></li>
-      <li tabindex="0" aria-label="ggplot2"><img src="{{ site.baseurl }}/images/software/ggplot2.png" alt="ggplot2"></li>
-      <li tabindex="0" aria-label="Plotly"><img src="{{ site.baseurl }}/images/software/plotly.svg" alt="Plotly"></li>
-      <li tabindex="0" aria-label="Matplotlib"><img src="{{ site.baseurl }}/images/software/matplotlib.svg" alt="Matplotlib"></li>
-      <li tabindex="0" aria-label="Excel"><img src="{{ site.baseurl }}/images/software/excel.svg" alt="Excel"></li>
-      <li tabindex="0" aria-label="ANSYS Fluent"><img src="{{ site.baseurl }}/images/software/ansys-fluent-symbol.svg" alt="ANSYS Fluent"></li>
-      <li tabindex="0" aria-label="Rhino 3D"><img src="{{ site.baseurl }}/images/software/rhino-3d-symbol.svg" alt="Rhino 3D"></li>
-      <li tabindex="0" aria-label="Grasshopper"><img src="{{ site.baseurl }}/images/software/grasshopper-symbol.svg" alt="Grasshopper"></li>
-      <li tabindex="0" aria-label="ANT for Grasshopper"><img src="{{ site.baseurl }}/images/software/ant-for-grasshopper-symbol.svg" alt="ANT for Grasshopper"></li>
-      <li tabindex="0" aria-label="CONTAM"><img src="{{ site.baseurl }}/images/software/contam-symbol.svg" alt="CONTAM"></li>
-      <li tabindex="0" aria-label="Ladybug Tools"><img src="{{ site.baseurl }}/images/software/ladybug-tools-symbol.svg" alt="Ladybug Tools"></li>
-      <li tabindex="0" aria-label="Honeybee"><img src="{{ site.baseurl }}/images/software/honeybee-symbol.svg" alt="Honeybee"></li>
-      <li tabindex="0" aria-label="Word"><img src="{{ site.baseurl }}/images/software/word.svg" alt="Word"></li>
-      <li tabindex="0" aria-label="PowerPoint"><img src="{{ site.baseurl }}/images/software/powerpoint.svg" alt="PowerPoint"></li>
-      <li tabindex="0" aria-label="EndNote"><img src="{{ site.baseurl }}/images/software/endnote-symbol.svg" alt="EndNote"></li>
+      <li tabindex="0" aria-label="Python &middot; Programming"><img src="{{ site.baseurl }}/images/software/python.svg" alt="Python"></li>
+      <li tabindex="0" aria-label="R &middot; Statistics"><img src="{{ site.baseurl }}/images/software/r.svg" alt="R"></li>
+      <li tabindex="0" aria-label="MATLAB &middot; Numerical analysis"><img src="{{ site.baseurl }}/images/software/matlab.svg" alt="MATLAB"></li>
+      <li tabindex="0" aria-label="SPSS &middot; Statistics"><img src="{{ site.baseurl }}/images/software/spss.svg" alt="SPSS"></li>
+      <li tabindex="0" aria-label="WEKA &middot; Machine learning"><img src="{{ site.baseurl }}/images/software/weka.png" alt="WEKA"></li>
+      <li tabindex="0" aria-label="scikit-learn &middot; Machine learning"><img src="{{ site.baseurl }}/images/software/scikitlearn.svg" alt="scikit-learn"></li>
+      <li tabindex="0" aria-label="TensorFlow &middot; Deep learning"><img src="{{ site.baseurl }}/images/software/tensorflow.svg" alt="TensorFlow"></li>
+      <li tabindex="0" aria-label="ggplot2 &middot; Data graphics"><img src="{{ site.baseurl }}/images/software/ggplot2.png" alt="ggplot2"></li>
+      <li tabindex="0" aria-label="Plotly &middot; Interactive charts"><img src="{{ site.baseurl }}/images/software/plotly.svg" alt="Plotly"></li>
+      <li tabindex="0" aria-label="Matplotlib &middot; Plotting"><img src="{{ site.baseurl }}/images/software/matplotlib.svg" alt="Matplotlib"></li>
+      <li tabindex="0" aria-label="Excel &middot; Data analysis"><img src="{{ site.baseurl }}/images/software/excel.svg" alt="Excel"></li>
+      <li tabindex="0" aria-label="ANSYS Fluent &middot; Fluid simulation"><img src="{{ site.baseurl }}/images/software/ansys-fluent.png" alt="ANSYS Fluent"></li>
+      <li tabindex="0" aria-label="Rhino 3D &middot; 3D modelling"><img src="{{ site.baseurl }}/images/software/rhino-3d.png" alt="Rhino 3D"></li>
+      <li tabindex="0" aria-label="Grasshopper &middot; Parametric design"><img src="{{ site.baseurl }}/images/software/grasshopper.png" alt="Grasshopper"></li>
+      <li tabindex="0" aria-label="ANT for Grasshopper &middot; Multizone airflow"><img src="{{ site.baseurl }}/images/software/ant.png" alt="ANT for Grasshopper"></li>
+      <li tabindex="0" aria-label="CONTAM &middot; Air quality modelling"><b>CONTAM</b></li>
+      <li tabindex="0" aria-label="Ladybug Tools &middot; Climate analysis"><img src="{{ site.baseurl }}/images/software/ladybug.png" alt="Ladybug Tools"></li>
+      <li tabindex="0" aria-label="Honeybee &middot; Building simulation"><img src="{{ site.baseurl }}/images/software/honeybee.png" alt="Honeybee"></li>
+      <li tabindex="0" aria-label="Word &middot; Writing"><img src="{{ site.baseurl }}/images/software/word.svg" alt="Word"></li>
+      <li tabindex="0" aria-label="PowerPoint &middot; Presentations"><img src="{{ site.baseurl }}/images/software/powerpoint.svg" alt="PowerPoint"></li>
+      <li tabindex="0" aria-label="EndNote &middot; Citations"><img src="{{ site.baseurl }}/images/software/endnote.png" alt="EndNote"></li>
     </ul>
     <button type="button" aria-label="Next software" data-step="1" hidden>&rsaquo;</button>
-  </div>
-</section>
-
-<section>
-  <h2>Air quality guidelines</h2>
-  <div class="guide-covers">
-    <a href="https://www.who.int/publications/i/item/9789289002134"><img src="{{ site.baseurl }}/images/who-indoor.jpg" width="159" height="240" alt="">WHO guidelines for indoor air quality: selected pollutants (2010)</a>
-    <a href="https://www.who.int/publications/i/item/9789240034228"><img src="{{ site.baseurl }}/images/who-global.jpg" width="160" height="240" alt="">WHO global air quality guidelines (2021)</a>
   </div>
 </section>
 
@@ -111,7 +109,6 @@ redirect_from:
   <div>
     <p><strong>Urdu</strong> &middot; Native language</p>
     <p><strong>English (CEFR)</strong><br>C1 in listening, reading and spoken interaction<br>B2 in spoken production and writing</p>
-    <a href="{{ site.baseurl }}/education/">Education and certifications</a>
   </div>
 </section>
 
