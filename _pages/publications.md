@@ -6,7 +6,7 @@ permalink: /publications/
 
 <div class="research">
 <h1>Publications and theses</h1>
-<nav aria-label="Research sections"><a href="#publications">Publications</a><a href="#theses">Theses</a></nav>
+<nav aria-label="Research sections"><a href="#publications">Publications</a><a href="#imceet-2025">Online presentation</a><a href="#theses">Theses</a></nav>
 <div class="project-list">
 <section id="publications">
   <h2><span>Publication 01</span>Scientific Reports</h2>
@@ -67,6 +67,21 @@ permalink: /publications/
       </div>
     </article>
   </div>
+</section>
+<section id="imceet-2025">
+  <h2><span>2025</span>Online presentation</h2>
+  <article>
+    <h3>Prediction of PM<sub>2.5</sub> AQI in Lahore and Karachi Using Machine Learning Models: Analyzing Meteorological Parameters</h3>
+    <p class="project-meta">Online PowerPoint presentation &middot; 3rd International Multidisciplinary Conference on Emerging Trends in Engineering Technology (IMCEET 2025)</p>
+    <img style="max-width:240px" src="{{ site.baseurl }}/images/conferences/imceet-2025.png" alt="IMCEET 2025 conference logo" loading="lazy">
+    <p>I presented a comparison of machine learning models for predicting the PM<sub>2.5</sub> Air Quality Index in Lahore and Karachi using temperature, dew point, relative humidity, wind speed and wind direction.</p>
+    <p>The initial neural network performed poorly. Random forest, gradient boosting, k-nearest neighbours and support vector regression each achieved a mean absolute percentage error (MAPE) below 10% in the reported tests.</p>
+    <p>The workflow used a synthetic target. Testing against observed air quality data would help establish how well these models could support public health planning.</p>
+    <figure class="ant-example" style="max-width:410px;margin-inline:auto">
+      <a href="{{ site.baseurl }}/images/conferences/pm25-workflow.png"><img src="{{ site.baseurl }}/images/conferences/pm25-workflow.png" alt="Lahore and Karachi weather data, SPSS analysis, synthetic target generation, model training and comparison by prediction error" loading="lazy"></a>
+      <figcaption>From weather station data to model selection for PM<sub>2.5</sub> AQI prediction.</figcaption>
+    </figure>
+  </article>
 </section>
 </div>
 <section id="theses">
