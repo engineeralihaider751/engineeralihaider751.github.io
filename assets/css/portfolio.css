@@ -228,3 +228,7 @@ body.profile {
 @media(max-width:760px) {
   .profile .education-list .org-logo { margin-bottom:16px; }
 }
+
+.profile .employer-logo { max-width: 150px; max-height: 80px; }
+.role-skills { margin-top: .6rem; }
+.role-skills .course-list { margin-top: .25rem; color: inherit; }
