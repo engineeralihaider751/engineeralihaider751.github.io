@@ -108,12 +108,4 @@ redirect_from:
   </div>
 </section>
 
-<section>
-  <h2>Languages</h2>
-  <div>
-    <p><strong>Urdu</strong> &middot; Native language</p>
-    <p><strong>English (CEFR)</strong><br>C1 in listening, reading and spoken interaction<br>B2 in spoken production and writing</p>
-  </div>
-</section>
-
 <script src="{{ site.baseurl }}/assets/js/profile-lists.js?v=2" defer></script>
