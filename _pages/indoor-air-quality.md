@@ -7,6 +7,50 @@ permalink: /indoor-air-quality/
 
 <p>A selection of public resources for studying indoor pollutants, measuring exposure and improving ventilation.</p>
 
+<section id="library">
+  <h2>Indoor Air Quality Library</h2>
+  <div>
+    <h3>Open access books</h3>
+    <article>
+      <strong><a href="https://www.mdpi.com/books/reprint/3182">Indoor Air Quality</a></strong>
+      <p>Start here for studies of how people perceive indoor air and how researchers assess conditions in buildings.</p>
+      <a href="https://mdpi-res.com/bookfiles/book/3182/Indoor_Air_Quality.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a> <small>(MDPI, 2020, 26 MB)</small>
+      <details hidden>
+        <summary>Read on this page</summary>
+        <template><iframe title="Indoor Air Quality PDF" src="https://mdpi-res.com/bookfiles/book/3182/Indoor_Air_Quality.pdf#view=FitH" referrerpolicy="no-referrer"></iframe></template>
+      </details>
+    </article>
+    <article>
+      <strong><a href="https://www.mdpi.com/books/reprint/6732">Ventilation and Indoor Air Quality</a></strong>
+      <p>Explore ventilation in homes through field measurements, modelling and studies of ventilation technology.</p>
+      <a href="https://mdpi-res.com/bookfiles/topic/6732/Ventilation_and_Indoor_Air_Quality.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a> <small>(MDPI, 2023, 71 MB)</small>
+      <details hidden>
+        <summary>Read on this page</summary>
+        <template><iframe title="Ventilation and Indoor Air Quality PDF" src="https://mdpi-res.com/bookfiles/topic/6732/Ventilation_and_Indoor_Air_Quality.pdf#view=FitH" referrerpolicy="no-referrer"></iframe></template>
+      </details>
+    </article>
+    <h3>Recommended books for purchase</h3>
+    <article>
+      <strong><a href="https://www.routledge.com/Indoor-Air-Quality-The-Latest-Sampling-and-Analytical-Methods-Third-Edition/Hess-Kosa/p/book/9781315098180">Indoor Air Quality: The Latest Sampling and Analytical Methods</a></strong>
+      <p>Kathleen Hess-Kosa, 3rd edition. A practical reference for choosing sampling methods and interpreting laboratory results.</p>
+    </article>
+    <article>
+      <strong><a href="https://www.routledge.com/Indoor-Air-Quality-A-Guide-for-Facility-Managers-2nd-Edition/Bas/p/book/9780824740092">Indoor Air Quality: A Guide for Facility Managers</a></strong>
+      <p>Ed Bas, 2nd edition. A guide to investigating occupant complaints and managing air quality in occupied buildings.</p>
+    </article>
+  </div>
+</section>
+<script>
+  document.querySelectorAll("#library details").forEach(reader => {
+    reader.hidden = false;
+    reader.addEventListener("toggle", () => {
+      if (reader.open && !reader.querySelector("iframe")) {
+        reader.append(reader.querySelector("template").content.cloneNode(true));
+      }
+    });
+  });
+</script>
+
 <section>
   <h2>Recent papers</h2>
   <div>

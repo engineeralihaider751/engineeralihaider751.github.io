@@ -248,3 +248,9 @@ body.profile {
 #iaq-papers li { margin-bottom:16px; }
 #iaq-papers small { display:block; margin-top:3px; }
 #paper-status { color:var(--muted); font-size:16px; }
+
+#library article { margin:0 0 24px; }
+#library article p { margin:4px 0 6px; }
+#library details { margin-top:6px; }
+#library summary { cursor:pointer; }
+#library iframe { display:block; width:100%; height:72vh; border:1px solid var(--rule); margin-top:12px; }
